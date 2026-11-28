@@ -1,0 +1,93 @@
+// ==========================================================================
+// lc-ui global styles
+// Page-wide rules and the global classes. Loaded once per app through
+// lc-ui.scss, after tokens.css and fonts.scss. Grows section by section:
+// only what a built section needs goes in here.
+// Needs tokens.css (every var(--lc-...) below comes from it).
+// ==========================================================================
+
+// -- Base -------------------------------------------------------------------
+
+// Width and height include padding and border, so 44px tall means 44px tall.
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+// The browser's default 8px body margin would leave a gap around the sticky nav.
+body {
+  margin: 0;
+}
+
+// -- Page (Surface 0) -------------------------------------------------------
+// On <body> in each app's index.html, so everything (overlays included)
+// gets the background, font and ligature rule.
+
+.lc-page {
+  background: var(--lc-bg-gradient);
+  background-attachment: fixed;
+  color: var(--lc-text-body);
+  font-family: var(--lc-font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  font-feature-settings: var(--lc-font-features);
+  font-variant-ligatures: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.lc-page ::selection {
+  background: var(--lc-primary);
+  color: var(--lc-on-primary);
+}
+
+// Hard rule: "->" and "=>" stay literal. A component's `font:` shorthand
+// resets ligature settings, so this one is !important on purpose.
+.lc-page,
+.lc-page *,
+.lc-page *::before,
+.lc-page *::after {
+  font-variant-ligatures: none !important;
+  font-feature-settings: 'liga' 0, 'calt' 0, 'dlig' 0 !important;
+}
+
+// -- Layout -----------------------------------------------------------------
+
+// Centers content at 1200px max, with the fluid side gutter.
+.lc-container {
+  width: 100%;
+  max-width: var(--lc-container);
+  margin-inline: auto;
+  padding-inline: var(--lc-gutter-x);
+}
+
+// Hidden on screen, still read by screen readers.
+.lc-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+// -- Interaction contract: keyboard focus -----------------------------------
+// One focus ring for everything a keyboard can reach: 2px yellow, 3px out.
+// :where() gives the selector zero specificity, so any component that needs
+// a different ring (inputs use a border + glow) overrides it without a fight.
+// Elements with tabindex="-1" are left out: they are focused by code only.
+
+:where(a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex='-1'])):focus-visible {
+  outline: 2px solid var(--lc-primary);
+  outline-offset: 3px;
+}
+
+// <main id="main" tabindex="-1"> receives focus from the skip link. Focus moves
+// there so the next Tab starts in the content; a ring around the whole page
+// would only be noise.
+main:focus {
+  outline: none;
+}

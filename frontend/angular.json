@@ -145,6 +145,26 @@
           "builder": "@angular/build:unit-test"
         }
       }
+    },
+    "shared": {
+      "projectType": "library",
+      "root": "shared",
+      "sourceRoot": "shared",
+      "prefix": "lc",
+      "schematics": {
+        "@schematics/angular:component": {
+          "style": "scss"
+        }
+      },
+      "architect": {
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "buildTarget": "portfolio:build:development",
+            "tsConfig": "shared/tsconfig.spec.json"
+          }
+        }
+      }
     }
   }
 }

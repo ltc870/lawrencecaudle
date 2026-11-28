@@ -46,11 +46,16 @@ jobs:
       - name: Test the blog
         run: npx ng test blog --no-watch
 
+      - name: Test shared components
+        run: npx ng test shared --no-watch
+
       - name: Build the portfolio
         run: npx ng build portfolio
 
       - name: Build the blog
         run: npx ng build blog
+
+      
 
   backend:
     name: Backend
