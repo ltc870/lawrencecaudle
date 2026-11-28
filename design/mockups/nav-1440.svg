@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1950" viewBox="0 0 1440 1950" role="img" aria-label="lc-nav states at 1440px">
+<title>lc-nav states at 1440px</title>
+<defs>
+<radialGradient id="gy1" gradientUnits="userSpaceOnUse" cx="1267.2" cy="20.0" r="900" gradientTransform="translate(0 20.0) scale(1 0.5778) translate(0 -20.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go2" gradientUnits="userSpaceOnUse" cx="-72.0" cy="496.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy3" gradientUnits="userSpaceOnUse" cx="1267.2" cy="216.0" r="900" gradientTransform="translate(0 216.0) scale(1 0.5778) translate(0 -216.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go4" gradientUnits="userSpaceOnUse" cx="-72.0" cy="692.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy5" gradientUnits="userSpaceOnUse" cx="1267.2" cy="412.0" r="900" gradientTransform="translate(0 412.0) scale(1 0.5778) translate(0 -412.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go6" gradientUnits="userSpaceOnUse" cx="-72.0" cy="888.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy7" gradientUnits="userSpaceOnUse" cx="1267.2" cy="608.0" r="900" gradientTransform="translate(0 608.0) scale(1 0.5778) translate(0 -608.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go8" gradientUnits="userSpaceOnUse" cx="-72.0" cy="1084.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy9" gradientUnits="userSpaceOnUse" cx="1267.2" cy="820.0" r="900" gradientTransform="translate(0 820.0) scale(1 0.5778) translate(0 -820.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go10" gradientUnits="userSpaceOnUse" cx="-72.0" cy="1296.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy11" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1016.0" r="900" gradientTransform="translate(0 1016.0) scale(1 0.5778) translate(0 -1016.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go12" gradientUnits="userSpaceOnUse" cx="-72.0" cy="1492.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy13" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1212.0" r="900" gradientTransform="translate(0 1212.0) scale(1 0.5778) translate(0 -1212.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go14" gradientUnits="userSpaceOnUse" cx="-72.0" cy="1688.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="gy15" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1408.0" r="900" gradientTransform="translate(0 1408.0) scale(1 0.5778) translate(0 -1408.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go16" gradientUnits="userSpaceOnUse" cx="-72.0" cy="1884.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<filter id="blur17" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="under18"><rect x="0" y="1448" width="1440" height="72"/></clipPath>
+<clipPath id="below19"><rect x="0" y="1520" width="1440" height="64"/></clipPath>
+<radialGradient id="gy20" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1604.0" r="900" gradientTransform="translate(0 1604.0) scale(1 0.5778) translate(0 -1604.0)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go21" gradientUnits="userSpaceOnUse" cx="-72.0" cy="2080.0" r="700"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="1950" fill="#151517"/>
+<rect x="0" y="0" width="1440" height="60" fill="#151517"/>
+<text x="16" y="26" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 01 portfolio, default (Home page) | 1440px</text>
+<text y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">one row: wordmark left, links right. On Home no link is current: the wordmark is the way home.</tspan></text>
+<rect x="0" y="60" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="60" width="1440" height="136" fill="url(#gy1)"/>
+<rect x="0" y="60" width="1440" height="136" fill="url(#go2)"/>
+<rect x="0" y="60" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="131" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="83.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="100.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="101.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="101.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.0" y="101.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="100.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="101.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="196" width="1440" height="60" fill="#151517"/>
+<text x="16" y="222" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 02 portfolio, current page: Projects</text>
+<text y="241" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">aria-current="page": text #F2F2EE + 2px #F2B705 underline (inset box-shadow), radius 10 10 2 2.</tspan></text>
+<rect x="0" y="256" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="256" width="1440" height="136" fill="url(#gy3)"/>
+<rect x="0" y="256" width="1440" height="136" fill="url(#go4)"/>
+<rect x="0" y="256" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="327" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="279.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="296.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="297.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="297.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<rect x="1036.0" y="312.0" width="78.9" height="2" rx="1" fill="#F2B705"/>
+<text x="1046.0" y="297.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="296.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="297.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="392" width="1440" height="60" fill="#151517"/>
+<text x="16" y="418" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 03 hover: Contact (Projects current)</text>
+<text y="437" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">hover: text #F2F2EE, fill rgba(255,255,255,0.05), radius 10. No lift on nav links. Transition 0.2s ease-in-out (reduced motion: none).</tspan></text>
+<rect x="0" y="452" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="452" width="1440" height="136" fill="url(#gy5)"/>
+<rect x="0" y="452" width="1440" height="136" fill="url(#go6)"/>
+<rect x="0" y="452" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="523" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="475.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="492.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="493.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="493.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<rect x="1036.0" y="508.0" width="78.9" height="2" rx="1" fill="#F2B705"/>
+<text x="1046.0" y="493.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="492.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<rect x="1199.5" y="466.0" width="80.5" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.05"/>
+<text x="1211.5" y="493.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="588" width="1440" height="60" fill="#151517"/>
+<text x="16" y="614" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 04 hover: Blog -&gt; (external)</text>
+<text y="633" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">external link: JetBrains Mono 13px #8A8D94; on hover #F2F2EE + the same fill. Opens a new tab; screen readers hear "(external site, opens in a new tab)".</tspan></text>
+<rect x="0" y="648" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="648" width="1440" height="136" fill="url(#gy7)"/>
+<rect x="0" y="648" width="1440" height="136" fill="url(#go8)"/>
+<rect x="0" y="648" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="719" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="671.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="688.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="689.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="689.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.0" y="689.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<rect x="1118.9" y="662.0" width="78.6" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.05"/>
+<text y="688.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="689.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="784" width="1440" height="76" fill="#151517"/>
+<text x="16" y="810" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 05 keyboard: first Tab shows the skip link</text>
+<text y="829" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">Hidden until focused (.lc-sr-only style), then shown over the wordmark: #F2B705 pill, #0E0E0C Inter 600 15px, 44px tall, radius 12, ring 2px #F2B705 at 3px. Enter focuses &lt;main id="main" tabindex="-1"&gt;.</tspan></text>
+<text y="845" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">Both sites.</tspan></text>
+<rect x="0" y="860" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="860" width="1440" height="136" fill="url(#gy9)"/>
+<rect x="0" y="860" width="1440" height="136" fill="url(#go10)"/>
+<rect x="0" y="860" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="931" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="883.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="900.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="901.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="901.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.0" y="901.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="900.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="901.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="160.0" y="874.0" width="185.7" height="44" rx="12" fill="#F2B705"/>
+<text x="178.0" y="901.2" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Skip to main content</text>
+<rect x="156.0" y="870.0" width="193.7" height="52.0" rx="16" fill="none" stroke="#F2B705" stroke-width="2"/>
+<rect x="0" y="996" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1022" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 06 keyboard focus: wordmark</text>
+<text y="1041" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">focus-visible: 2px #F2B705 outline, 3px offset, follows the radius (8px on the wordmark). Mouse clicks show no ring.</tspan></text>
+<rect x="0" y="1056" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="1056" width="1440" height="136" fill="url(#gy11)"/>
+<rect x="0" y="1056" width="1440" height="136" fill="url(#go12)"/>
+<rect x="0" y="1056" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="1127" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="1079.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="1096.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="1097.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<rect x="156.0" y="1066.0" width="188.0" height="52.0" rx="12" fill="none" stroke="#F2B705" stroke-width="2"/>
+<text x="976.9" y="1097.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.0" y="1097.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="1096.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="1097.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="1192" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1218" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 07 keyboard focus: Projects (current page)</text>
+<text y="1237" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">focus ring and current underline together. Tab order: skip link, wordmark, About, Projects, Blog -</tspan><tspan x="692.20">&gt;, Contact.</tspan></text>
+<rect x="0" y="1252" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="1252" width="1440" height="136" fill="url(#gy13)"/>
+<rect x="0" y="1252" width="1440" height="136" fill="url(#go14)"/>
+<rect x="0" y="1252" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="1323" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="1275.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="1292.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="1293.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="1293.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<rect x="1036.0" y="1308.0" width="78.9" height="2" rx="1" fill="#F2B705"/>
+<text x="1046.0" y="1293.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<rect x="1030.0" y="1262.0" width="90.9" height="52.0" rx="14" fill="none" stroke="#F2B705" stroke-width="2"/>
+<text y="1292.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="1293.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="1388" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1414" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 08 scrolled: sticky over the page</text>
+<text y="1433" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">position: sticky; top: 0; z-index 40. Background rgba(14,14,12,0.74) + backdrop-filter: blur(14px), so content under it is blurred.</tspan></text>
+<rect x="0" y="1448" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="1448" width="1440" height="136" fill="url(#gy15)"/>
+<rect x="0" y="1448" width="1440" height="136" fill="url(#go16)"/>
+<g clip-path="url(#under18)">
+<g filter="url(#blur17)">
+<text x="160.0" y="1478.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">I'm Lawrence Caudle, a C#/.NET software engineer. I build web</text>
+<text x="160.0" y="1510.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">APIs, learning tools and the sites you're reading now, with a focus on</text>
+<text x="160.0" y="1542.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">async code and testable design. I came to software by way of</text>
+<text x="160.0" y="1574.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">agriculture and education.</text>
+</g>
+</g>
+<g clip-path="url(#below19)">
+<g>
+<text x="160.0" y="1478.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">I'm Lawrence Caudle, a C#/.NET software engineer. I build web</text>
+<text x="160.0" y="1510.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">APIs, learning tools and the sites you're reading now, with a focus on</text>
+<text x="160.0" y="1542.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">async code and testable design. I came to software by way of</text>
+<text x="160.0" y="1574.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#C7C9CE">agriculture and education.</text>
+</g>
+</g>
+<rect x="0" y="1448" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="1519" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="1471.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="1488.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="1489.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<text x="976.9" y="1489.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.0" y="1489.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="1488.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.93">Blog -</tspan><tspan x="1177.73">&gt;</tspan></text>
+<text x="1211.5" y="1489.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<rect x="0" y="1584" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1610" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 09 blog site, same component: Home current</text>
+<text y="1629" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">Same lc-nav with the blog's links: Home, Tags, About, RSS (15px icon + text), lawrencecaudle.com -</tspan><tspan x="692.20">&gt; (external).</tspan></text>
+<rect x="0" y="1644" width="1440" height="136" fill="#0E0E0C"/>
+<rect x="0" y="1644" width="1440" height="136" fill="url(#gy20)"/>
+<rect x="0" y="1644" width="1440" height="136" fill="url(#go21)"/>
+<rect x="0" y="1644" width="1440" height="72" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="1715" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160.0" y="1667.0" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="173.0" y="1684.2" text-anchor="middle" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196.0" y="1685.0" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE<tspan fill="#F2B705">_</tspan>CAUDLE</text>
+<rect x="819.0" y="1700.0" width="62.4" height="2" rx="1" fill="#F2B705"/>
+<text x="829.0" y="1685.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Home</text>
+<text x="897.3" y="1685.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Tags</text>
+<text x="959.0" y="1685.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<g transform="translate(1028.1 1672.5) scale(0.6250)" fill="none" stroke="#C7C9CE" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.4" fill="#C7C9CE"/></g>
+<text x="1049.1" y="1685.2" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">RSS</text>
+<text y="1684.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1104.20">lawrencecaudle.com -</tspan><tspan x="1260.20">&gt;</tspan></text>
+<rect x="0" y="1780" width="1440" height="154" fill="#151517"/>
+<text x="16" y="1806" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// spec</text>
+<text y="1828" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">viewport 1440px | container max 1200px | gutter 40.0px | content 160 -</tspan><tspan x="499.00">&gt; 1280 (1120px)</tspan></text>
+<text y="1847" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">nav min-height 72px, padding-block 10px; .lc-nav__inner flex, space-between, align-items center, gap 8px 24px, flex-wrap</tspan></text>
+<text y="1866" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">wordmark: 26px mark (radius 7, #F2B705, 'LC' Share Tech Mono 12px), gap 10px, text Share Tech Mono 15px, letter-spacing 0.1em (180px)</tspan></text>
+<text y="1885" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">links: gap 2px; each padding 0 12px, height 44px, radius 10px, Inter 500 15px | portfolio 315px, blog 463px</tspan></text>
+<text y="1904" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">sticky: top 0, z-index var(--lc-z-nav) = 40 | border-bottom 1px var(--lc-border)</tspan></text>
+<text y="1923" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16.00">contrast on the nav background: body text 11.7:1, muted (external link) 5.8:1, yellow ring 10.6:1</tspan></text>
+</svg>

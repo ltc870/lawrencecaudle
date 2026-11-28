@@ -1,0 +1,218 @@
+// ==========================================================================
+// lc-nav
+// Sticky top bar shared by both sites: skip link, wordmark, links.
+// Mockups: claude/mockups/nav-390.svg, nav-768.svg, nav-1440.svg.
+// Colors, sizes and fonts come from tokens.css (var(--lc-...)).
+// The yellow focus ring comes from the global rule in _global.scss.
+// ==========================================================================
+
+@use '../../styles/breakpoints';
+
+// -- Host: the sticky part ----------------------------------------------------
+// Sticky goes on the host, not on <header>. A sticky element only sticks
+// inside its parent, and <header>'s parent (this host) is exactly as tall as
+// the header, so it would have no room to stick. The host's parent is the app
+// root, which is as tall as the page.
+// display: block because a custom element like <lc-nav> is inline by default.
+
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: var(--lc-z-nav);
+}
+
+// -- Bar ----------------------------------------------------------------------
+
+.lc-nav {
+  // --lc-bg (#0E0E0C) at 74%, blurred, so content scrolling under it stays
+  // readable but faint (frame 08).
+  background: rgba(14, 14, 12, 0.74);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--lc-border);
+}
+
+.lc-nav__inner {
+  // The skip link is positioned against this box.
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  min-height: 72px;
+  padding-block: 10px;
+}
+
+// -- Skip link (R20) ----------------------------------------------------------
+// Hidden until it has keyboard focus, then a primary-button pill over the
+// wordmark (frame 05).
+
+.lc-skip-link {
+  position: absolute;
+  // Same spot as the wordmark: the container's side gutter, and centered in
+  // the 72px bar ((72 - 44) / 2 = 14px).
+  top: 14px;
+  left: var(--lc-gutter-x);
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: var(--lc-radius-control);
+  background: var(--lc-primary);
+  color: var(--lc-on-primary);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  font: 600 var(--lc-fs-ui) / 1 var(--lc-font-sans);
+  text-decoration: none;
+  white-space: nowrap;
+
+  // Not focused: visually hidden (the same recipe as .lc-sr-only), but still
+  // in the tab order and still read by screen readers.
+  &:not(:focus) {
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    border: 0;
+  }
+}
+
+// -- Wordmark -----------------------------------------------------------------
+
+.lc-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  // The focus ring follows this radius.
+  border-radius: 8px;
+  color: var(--lc-text);
+  font: 400 15px / 1 var(--lc-font-label);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+// The yellow "LC" tile.
+.lc-wordmark__mark {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--lc-primary);
+  color: var(--lc-on-primary);
+  font: 400 12px / 1 var(--lc-font-label);
+  letter-spacing: 0;
+}
+
+// The yellow underscore in LAWRENCE_CAUDLE.
+.lc-wordmark__sep {
+  color: var(--lc-primary);
+}
+
+// -- Links --------------------------------------------------------------------
+
+.lc-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+}
+
+.lc-navlink {
+  display: inline-flex;
+  align-items: center;
+  // Space between the RSS icon and its label.
+  gap: 6px;
+  // 44px touch target.
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  color: var(--lc-text-body);
+  font: 500 var(--lc-fs-ui) / 1 var(--lc-font-sans);
+  text-decoration: none;
+  // A label never breaks over two lines ("lawrencecaudle.com ->").
+  white-space: nowrap;
+
+  // No lift on nav links (frame 03): only the text and a faint fill change.
+  &:hover {
+    color: var(--lc-text);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  // Current page: set by routerLinkActive + ariaCurrentWhenActive="page".
+  // Styling the attribute (not a class) means what screen readers hear and
+  // what sighted users see cannot disagree.
+  &[aria-current='page'] {
+    color: var(--lc-text);
+    box-shadow: inset 0 -2px 0 var(--lc-primary);
+    border-radius: 10px 10px 2px 2px;
+  }
+}
+
+// Links to the other site: mono and muted, so they read as "leaving".
+// Hover uses the same rule as the other links.
+.lc-navlink--out {
+  color: var(--lc-text-muted);
+  font-family: var(--lc-font-code);
+  font-size: 13px;
+}
+
+// -- Motion -------------------------------------------------------------------
+// Only for people who have not asked their system to reduce motion.
+// Only the hover and current-page properties fade. The focus ring is left
+// out on purpose, so it appears at once instead of fading in from gray.
+
+@media (prefers-reduced-motion: no-preference) {
+  .lc-navlink {
+    transition-property: color, background-color, box-shadow;
+    transition-duration: var(--lc-duration);
+    transition-timing-function: var(--lc-ease);
+  }
+}
+
+// -- 720px and below: two rows, links scroll sideways --------------------------
+
+@include breakpoints.below(720px) {
+  // Two rows here, so the wordmark sits at the top padding (10px), not
+  // centered in a 72px bar.
+  .lc-skip-link {
+    top: 10px;
+  }
+
+  .lc-nav__links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    // The 6px padding gives focus rings room inside the scrolling box (which
+    // clips anything outside it); the negative margin cancels the padding,
+    // and the extra 8px on each side lines the link text up with the
+    // wordmark (frame 11).
+    padding: 6px;
+    margin: -6px -14px;
+    // A full row of its own, plus the 14px pulled out on each side (a set
+    // width does not grow with negative margins, so it is added here).
+    width: calc(100% + 28px);
+    // No visible scrollbar; touch, trackpad and Shift+wheel still scroll.
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .lc-navlink {
+    flex: none;
+    padding: 0 10px;
+    font-size: 14.5px;
+  }
+
+  // Repeated because the rule above would otherwise make links out 14.5px too.
+  .lc-navlink--out {
+    font-size: 13px;
+  }
+}

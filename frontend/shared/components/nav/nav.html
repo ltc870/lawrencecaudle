@@ -1,0 +1,40 @@
+<header class="lc-nav">
+  <div class="lc-container lc-nav__inner">
+    <a href="#main" class="lc-skip-link" (click)="skipToMain($event)">Skip to main content</a>
+    <a class="lc-wordmark" routerLink="/" aria-label="Lawrence Caudle, home">
+      <span class="lc-wordmark__mark" aria-hidden="true">LC</span>
+      <span>LAWRENCE<span class="lc-wordmark__sep">_</span>CAUDLE</span>
+    </a>
+
+    <nav class="lc-nav__links" aria-label="Primary" (focusin)="revealFocusedLink($event)">
+      <ng-template #linkContent let-link>
+        @if (link.icon === 'rss') {
+          <ng-icon name="phosphorRss" size="15px" aria-hidden="true" />
+        }
+        {{ link.label }}
+      </ng-template>
+      @for (link of links(); track link.label) {
+        @if (link.kind === 'route') {
+          <a
+            class="lc-navlink"
+            [routerLink]="link.path"
+            routerLinkActive
+            ariaCurrentWhenActive="page"
+            [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+          >
+            <ng-container *ngTemplateOutlet="linkContent; context: { $implicit: link }" />
+          </a>
+        } @else if (link.kind === 'file') {
+          <a class="lc-navlink" [href]="link.path">
+            <ng-container *ngTemplateOutlet="linkContent; context: { $implicit: link }" />
+          </a>
+        } @else if (link.kind === 'external') {
+          <a class="lc-navlink lc-navlink--out" [href]="link.url" target="_blank" rel="noopener">
+            <ng-container *ngTemplateOutlet="linkContent; context: { $implicit: link }" />
+            <span class="lc-sr-only"> (external site, opens in a new tab)</span>
+          </a>
+        }
+      }
+    </nav>
+  </div>
+</header>
