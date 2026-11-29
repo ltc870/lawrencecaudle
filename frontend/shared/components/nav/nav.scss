@@ -1,9 +1,12 @@
 // ==========================================================================
 // lc-nav
 // Sticky top bar shared by both sites: skip link, wordmark, links.
-// Mockups: claude/mockups/nav-390.svg, nav-768.svg, nav-1440.svg.
+// Mockups: design/mockups/nav-390.svg, nav-768.svg, nav-1440.svg.
 // Colors, sizes and fonts come from tokens.css (var(--lc-...)).
 // The yellow focus ring comes from the global rule in _global.scss.
+// Mobile-first (R24): the base rules are the phone bar (two rows, links
+// scroll sideways); the "Wider than 720px" block near the end turns it into
+// one row.
 // ==========================================================================
 
 @use '../../styles/breakpoints';
@@ -51,9 +54,11 @@
 
 .lc-skip-link {
   position: absolute;
-  // Same spot as the wordmark: the container's side gutter, and centered in
-  // the 72px bar ((72 - 44) / 2 = 14px).
-  top: 14px;
+  // Phone: the two-row bar puts the wordmark at the top padding (10px), so
+  // the pill sits there too. Wider screens center it in the 72px bar
+  // (the "Wider than 720px" block).
+  top: 10px;
+  // Same spot as the wordmark: the container's side gutter.
   left: var(--lc-gutter-x);
   z-index: 1;
   display: inline-flex;
@@ -119,22 +124,43 @@
 
 .lc-nav__links {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 2px;
+  // One row that scrolls sideways when the links are wider than the screen.
+  overflow-x: auto;
+  // The 6px padding gives focus rings room inside the scrolling box (which
+  // clips anything outside it); the negative margin cancels the padding,
+  // and the extra 8px on each side lines the link text up with the
+  // wordmark (frame 11).
+  padding: 6px;
+  margin: -6px -14px;
+  // A full row of its own, plus the 14px pulled out on each side (a set
+  // width does not grow with negative margins, so it is added here).
+  width: calc(100% + 28px);
+  // No visible scrollbar; touch, trackpad and Shift+wheel still scroll.
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 .lc-navlink {
   display: inline-flex;
   align-items: center;
+  // Never shrink: in the scrolling strip a link keeps its full width and the
+  // strip scrolls instead. On wider screens nothing needs to shrink anyway.
+  flex: none;
   // Space between the RSS icon and its label.
   gap: 6px;
   // 44px touch target.
   min-height: 44px;
-  padding: 0 12px;
+  // Phone padding and size; wider screens use 0 12px and 15px.
+  padding: 0 10px;
   border-radius: 10px;
   color: var(--lc-text-body);
-  font: 500 var(--lc-fs-ui) / 1 var(--lc-font-sans);
+  font: 500 14.5px / 1 var(--lc-font-sans);
   text-decoration: none;
   // A label never breaks over two lines ("lawrencecaudle.com ->").
   white-space: nowrap;
@@ -155,14 +181,6 @@
   }
 }
 
-// Links to the other site: mono and muted, so they read as "leaving".
-// Hover uses the same rule as the other links.
-.lc-navlink--out {
-  color: var(--lc-text-muted);
-  font-family: var(--lc-font-code);
-  font-size: 13px;
-}
-
 // -- Motion -------------------------------------------------------------------
 // Only for people who have not asked their system to reduce motion.
 // Only the hover and current-page properties fade. The focus ring is left
@@ -176,43 +194,38 @@
   }
 }
 
-// -- 720px and below: two rows, links scroll sideways --------------------------
+// -- Wider than 720px: one row, links on the right ------------------------------
 
-@include breakpoints.below(720px) {
-  // Two rows here, so the wordmark sits at the top padding (10px), not
-  // centered in a 72px bar.
+@include breakpoints.above(720px) {
+  // One row: the wordmark is centered in the 72px bar ((72 - 44) / 2 = 14px),
+  // so the pill is too.
   .lc-skip-link {
-    top: 10px;
+    top: 14px;
   }
 
+  // Back to a plain wrapping row: no scrolling, and no padding, negative
+  // margin or extra width (those were only there for the scrolling strip).
   .lc-nav__links {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    // The 6px padding gives focus rings room inside the scrolling box (which
-    // clips anything outside it); the negative margin cancels the padding,
-    // and the extra 8px on each side lines the link text up with the
-    // wordmark (frame 11).
-    padding: 6px;
-    margin: -6px -14px;
-    // A full row of its own, plus the 14px pulled out on each side (a set
-    // width does not grow with negative margins, so it is added here).
-    width: calc(100% + 28px);
-    // No visible scrollbar; touch, trackpad and Shift+wheel still scroll.
-    scrollbar-width: none;
-
-    &::-webkit-scrollbar {
-      display: none;
-    }
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding: 0;
+    margin: 0;
+    width: auto;
   }
 
   .lc-navlink {
-    flex: none;
-    padding: 0 10px;
-    font-size: 14.5px;
+    padding: 0 12px;
+    font-size: var(--lc-fs-ui);
   }
+}
 
-  // Repeated because the rule above would otherwise make links out 14.5px too.
-  .lc-navlink--out {
-    font-size: 13px;
-  }
+// -- Links to the other site --------------------------------------------------
+// Mono and muted, so they read as "leaving". Hover uses the .lc-navlink rule.
+// Below the wider-screen block on purpose: this rule and the .lc-navlink
+// font-size in that block have the same specificity, so the one written
+// later wins, and 13px holds at every width.
+.lc-navlink--out {
+  color: var(--lc-text-muted);
+  font-family: var(--lc-font-code);
+  font-size: 13px;
 }
