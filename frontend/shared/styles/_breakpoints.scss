@@ -1,9 +1,9 @@
 // ==========================================================================
 // lc-ui breakpoints
-// The design system's eight widths and one mixin for max-width media queries.
+// The design system's eight widths and one mixin for "wider than" media queries.
 // Outputs no CSS of its own: component SCSS files @use it, for example
 //   @use '../../styles/breakpoints';
-//   @include breakpoints.below(720px) { ... }
+//   @include breakpoints.above(720px) { ... }
 // Media queries cannot read CSS custom properties, so these live here and
 // not in tokens.css. What changes at each width: personal-website-design-system.md,
 // section "Breakpoints".
@@ -11,18 +11,24 @@
 
 @use 'sass:list';
 
-// Largest first. lc-ui is desktop-first: every query is max-width.
-$widths: 1180px, 1080px, 900px, 860px, 768px, 720px, 640px, 520px;
+// Smallest first. lc-ui is mobile-first (R24): a component's base styles are
+// the phone layout, and each above() block adds what changes on wider screens.
+// There is no below() on purpose, so a file can never mix the two directions.
+// tokens.css has one query of its own (640px), written out by hand because
+// it is plain CSS: keep it in step with this list.
+$widths: 520px, 640px, 720px, 768px, 860px, 900px, 1080px, 1180px;
 
-// Applies the rules inside it at $width and below.
+// Applies the rules inside it on screens wider than $width.
+// Range syntax (width > 720px) starts exactly where "720px and narrower" ends,
+// so every width keeps the meaning it has in the design system's table.
 // Only the widths above are allowed, so a one-off value stops the build
 // instead of quietly becoming a ninth breakpoint.
-@mixin below($width) {
+@mixin above($width) {
   @if not list.index($widths, $width) {
     @error 'Unknown breakpoint #{$width}. Use one of: #{$widths}.';
   }
 
-  @media (max-width: $width) {
+  @media (width > $width) {
     @content;
   }
 }
