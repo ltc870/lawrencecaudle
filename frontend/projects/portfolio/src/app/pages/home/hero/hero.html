@@ -1,0 +1,60 @@
+<section class="lc-container lc-hero" aria-labelledby="hero-title">
+  <div class="lc-hero__copy">
+    <p class="lc-label">// software engineer, C#/.NET</p>
+    <h1 id="hero-title" class="lc-display">I build reliable software with C# and .NET.</h1>
+    <p class="lc-lead">
+      I'm Lawrence Caudle, a C#/.NET software engineer. I build web APIs, learning tools and the
+      sites you're reading now, with a focus on async code and testable design. I came to software
+      by way of agriculture and education.
+    </p>
+    <div class="lc-hero__actions">
+      <a class="lc-btn lc-btn--primary" routerLink="/projects">See my projects -&gt;</a>
+      <a class="lc-btn lc-btn--secondary" routerLink="/resume">Resume</a>
+      <a
+        class="lc-btn lc-btn--ghost"
+        href="https://blog.lawrencecaudle.com"
+        target="_blank"
+        rel="noopener"
+        >Read the blog -&gt; <span class="lc-sr-only"> (external site, opens in a new tab)</span></a
+      >
+    </div>
+    <ul class="lc-hero__facts">
+      <li><b>Focus</b> C#/.NET, web APIs, testing</li>
+      <li><b>Open to</b> software engineering roles</li>
+      <li><b>Based in</b> Louisville, Kentucky</li>
+    </ul>
+  </div>
+  <aside class="lc-card lc-now">
+    <div class="lc-panel-bar">
+      <div>
+        <p class="lc-label">// currently building</p>
+        <span class="lc-panel-bar__file">now.log</span>
+      </div>
+      <span class="lc-status lc-status--live">Live</span>
+    </div>
+    <ol class="lc-now__list">
+      @for (nowItem of nowItems; track nowItem.title; let index = $index) {
+        <li class="lc-now__row">
+          <span class="lc-now__idx">{{ rowNumber(index) }}</span>
+          <div>
+            <p class="lc-now__title">{{ nowItem.title }}</p>
+            <p class="lc-now__detail">{{ nowItem.detail }}</p>
+          </div>
+          <span class="lc-now__state" [class]="`lc-now__state--${nowItem.state}`">{{
+            stateLabels[nowItem.state]
+          }}</span>
+        </li>
+      }
+    </ol>
+    <div class="lc-panel-foot">
+      <p class="lc-meta">updated {{ nowUpdated }}</p>
+      <a
+        class="lc-link lc-panel-foot__action"
+        href="https://blog.lawrencecaudle.com"
+        target="_blank"
+        rel="noopener"
+        >Build notes -&gt; <span class="lc-sr-only">(on the blog, opens in a new tab)</span></a
+      >
+    </div>
+  </aside>
+</section>

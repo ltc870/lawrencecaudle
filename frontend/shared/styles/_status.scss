@@ -1,0 +1,58 @@
+// lc-ui status pills. Only the variants a built section uses.
+
+.lc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: var(--lc-radius-pill);
+  font: 500 11.5px / 1 var(--lc-font-code);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+// The dot before the text.
+.lc-status::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+// Larger and not uppercase: it reads as a live readout, not a tag.
+.lc-status--live {
+  min-height: 32px;
+  padding: 0 14px 0 12px;
+  border: 1px solid var(--lc-border-strong);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--lc-text);
+  font-size: 12.5px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.lc-status--live::before {
+  background: var(--lc-primary);
+  box-shadow: 0 0 0 3px rgba(242, 183, 5, 0.18);
+}
+
+// The yellow halo around the dot widens and fades, then returns.
+@media (prefers-reduced-motion: no-preference) {
+  .lc-status--live::before {
+    animation: lc-pulse 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes lc-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px rgba(242, 183, 5, 0.18);
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px rgba(242, 183, 5, 0.04);
+  }
+}

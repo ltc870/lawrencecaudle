@@ -1,0 +1,149 @@
+// Home hero: copy column and the "currently building" panel.
+// Mobile-first (R24): the base rules are the phone layout.
+
+@use '../../../../../../../shared/styles/breakpoints';
+
+// A component's host element is inline by default.
+:host {
+  display: block;
+}
+
+// One column on phones and tablets; copy beside the panel above 1080px.
+.lc-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+  padding-block: clamp(3.5rem, 7vw, 6rem) clamp(3rem, 6vw, 5rem);
+
+  @include breakpoints.above(1080px) {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  }
+}
+
+// -- Copy column --------------------------------------------------------------
+
+.lc-hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.lc-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.lc-hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    font: 400 13px / 1.4 var(--lc-font-code);
+    color: var(--lc-text-muted);
+  }
+
+  b {
+    font-weight: 500;
+    color: var(--lc-text-body);
+  }
+}
+
+// -- Panel ----------------------------------------------------------------------
+
+// The bar and rows run edge to edge, so the card's padding goes.
+.lc-now {
+  padding: 0;
+  overflow: hidden;
+}
+
+// Faint horizontal scan lines every 28px behind the rows.
+.lc-now__list {
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: repeating-linear-gradient(0deg, var(--lc-readout-grid) 0 1px, transparent 1px 28px);
+}
+
+// Phones: number, then text, with the tag under the text.
+// Above 520px: number, text, tag in one line.
+.lc-now__row {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 8px 12px;
+  align-items: start;
+  padding: 16px;
+  border-bottom: 1px solid var(--lc-border);
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  @include breakpoints.above(520px) {
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+}
+
+.lc-now__idx {
+  padding-top: 2px;
+  font: 400 13px / 1.4 var(--lc-font-label);
+  color: var(--lc-text-muted);
+}
+
+.lc-now__title {
+  margin: 0;
+  font: 600 15.5px / 1.4 var(--lc-font-sans);
+  color: var(--lc-text);
+}
+
+.lc-now__detail {
+  margin: 5px 0 0;
+  font: 400 12.5px / 1.6 var(--lc-font-code);
+  color: var(--lc-text-muted);
+}
+
+// The text stays "Now", "Ongoing", "Next"; the capitals are only visual.
+.lc-now__state {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 1px;
+  padding: 6px 8px;
+  border: 1px solid var(--lc-border-strong);
+  border-radius: 6px;
+  font: 500 11px / 1 var(--lc-font-code);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--lc-text-body);
+
+  @include breakpoints.above(520px) {
+    grid-column: auto;
+    justify-self: auto;
+  }
+}
+
+.lc-now__state--now {
+  border-color: rgba(242, 183, 5, 0.32);
+  background: var(--lc-primary-soft);
+  color: var(--lc-primary);
+}
+
+.lc-now__state--ongoing {
+  border-color: var(--lc-accent-line);
+  background: var(--lc-accent-soft);
+  color: var(--lc-accent);
+}
+
+.lc-now__state--next {
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #b4b7bd;
+}

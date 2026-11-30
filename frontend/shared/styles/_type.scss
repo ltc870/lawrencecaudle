@@ -1,0 +1,58 @@
+// lc-ui type classes. Only the ones a built section uses.
+
+// Always written with a "// " prefix in the copy.
+.lc-label {
+  margin: 0;
+  font-family: var(--lc-font-label);
+  font-size: var(--lc-fs-label);
+  letter-spacing: 0.04em;
+  color: var(--lc-primary);
+}
+
+.lc-display {
+  margin: 0;
+  font-size: var(--lc-fs-display);
+  font-weight: var(--lc-fw-head);
+  line-height: 1.04;
+  letter-spacing: var(--lc-tracking-tight);
+  color: var(--lc-text);
+  // Evens out line lengths, so the last line is never one short word.
+  // Not in the canvas; keeps "C# and .NET." together.
+  text-wrap: balance;
+}
+
+.lc-lead {
+  margin: 0;
+  font-size: var(--lc-fs-lead);
+  line-height: 1.6;
+  color: var(--lc-text-body);
+}
+
+.lc-meta {
+  margin: 0;
+  font-family: var(--lc-font-code);
+  font-size: 12.5px;
+  letter-spacing: 0.01em;
+  color: var(--lc-text-muted);
+}
+
+.lc-link {
+  border-radius: 4px;
+  color: var(--lc-text);
+  text-decoration: underline;
+  text-decoration-color: var(--lc-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.lc-link:hover {
+  color: var(--lc-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lc-link {
+    transition-property: color;
+    transition-duration: var(--lc-duration);
+    transition-timing-function: var(--lc-ease);
+  }
+}
