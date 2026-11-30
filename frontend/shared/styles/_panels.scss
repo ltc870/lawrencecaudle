@@ -1,0 +1,47 @@
+// lc-ui readout panels: the header strip and footer strip inside a .lc-card
+// whose own padding is set to 0. Shared by the now panel and, later, the stack panel.
+
+.lc-panel-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px 12px 20px;
+  border-bottom: 1px solid var(--lc-border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+// The left group: label and file name.
+.lc-panel-bar > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.lc-panel-bar__file {
+  font: 400 12.5px / 1 var(--lc-font-code);
+  color: var(--lc-text-muted);
+  white-space: nowrap;
+}
+
+.lc-panel-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px 20px;
+  border-top: 1px solid var(--lc-border);
+  background: rgba(255, 255, 255, 0.015);
+}
+
+// The footer's link: mono, with a 44px touch target.
+.lc-panel-foot__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 500 14px / 1 var(--lc-font-code);
+  white-space: nowrap;
+}

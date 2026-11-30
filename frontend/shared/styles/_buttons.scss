@@ -1,0 +1,70 @@
+// lc-ui buttons, on <a> or <button>. Only the variants a built section uses.
+
+.lc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: var(--lc-radius-control);
+  font: 600 var(--lc-fs-ui) / 1 var(--lc-font-sans);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.lc-btn--primary {
+  background: var(--lc-primary);
+  color: var(--lc-on-primary);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.lc-btn--primary:hover {
+  background: #f7c51f;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    var(--lc-glow);
+}
+
+.lc-btn--secondary {
+  border-color: var(--lc-border-strong);
+  background: var(--lc-surface-2);
+  color: var(--lc-text);
+  box-shadow: var(--lc-highlight);
+}
+
+.lc-btn--secondary:hover {
+  border-color: var(--lc-border-hot);
+  box-shadow:
+    var(--lc-highlight),
+    0 10px 24px -14px rgba(242, 183, 5, 0.35);
+}
+
+.lc-btn--ghost {
+  background: transparent;
+  color: var(--lc-text-body);
+}
+
+.lc-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--lc-text);
+}
+
+// Outline is left out of the transition so the focus ring appears at once.
+@media (prefers-reduced-motion: no-preference) {
+  .lc-btn {
+    transition-property: color, background-color, border-color, box-shadow, transform;
+    transition-duration: var(--lc-duration);
+    transition-timing-function: var(--lc-ease);
+  }
+
+  .lc-btn:hover {
+    transform: translateY(var(--lc-lift));
+  }
+
+  .lc-btn:active {
+    transform: translateY(0);
+  }
+}

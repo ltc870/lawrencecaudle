@@ -1,0 +1,10 @@
+// lc-ui surfaces. Surface 1: cards and panels.
+
+.lc-card {
+  position: relative;
+  padding: var(--lc-card-pad);
+  border: 1px solid var(--lc-border);
+  border-radius: var(--lc-radius-card);
+  background: var(--lc-surface-1-fill);
+  box-shadow: var(--lc-shadow-1);
+}

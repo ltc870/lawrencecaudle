@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2558.8" viewBox="0 0 1440 2558.8" role="img" aria-label="lc-hero states at 1440px">
+<title>lc-hero states at 1440px</title>
+<defs>
+<clipPath id="clip1"><rect x="0" y="76" width="1440" height="785.8"/></clipPath>
+<radialGradient id="gy2" gradientUnits="userSpaceOnUse" cx="1267.2" cy="4" r="900" gradientTransform="translate(0 4) scale(1 0.5777800000000001) translate(0 -4)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go3" gradientUnits="userSpaceOnUse" cx="-72" cy="1021" r="700" gradientTransform="translate(0 1021) scale(1 0.68571) translate(0 -1021)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<filter id="blur4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1"/></filter>
+<filter id="blur5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+<radialGradient id="tint6" gradientUnits="userSpaceOnUse" cx="1280" cy="258.5" r="420" gradientTransform="translate(0 258.5) scale(1 0.5714) translate(0 -258.5)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.06"/><stop offset="0.7" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<clipPath id="clip7"><rect x="0" y="921.8" width="1440" height="125"/></clipPath>
+<radialGradient id="gy8" gradientUnits="userSpaceOnUse" cx="1267.2" cy="300.8" r="900" gradientTransform="translate(0 300.8) scale(1 0.5777800000000001) translate(0 -300.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go9" gradientUnits="userSpaceOnUse" cx="-72" cy="1317.8" r="700" gradientTransform="translate(0 1317.8) scale(1 0.68571) translate(0 -1317.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<filter id="blur10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="clip11"><rect x="0" y="1106.8" width="1440" height="125"/></clipPath>
+<radialGradient id="gy12" gradientUnits="userSpaceOnUse" cx="1267.2" cy="485.8" r="900" gradientTransform="translate(0 485.8) scale(1 0.5777800000000001) translate(0 -485.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go13" gradientUnits="userSpaceOnUse" cx="-72" cy="1502.8" r="700" gradientTransform="translate(0 1502.8) scale(1 0.68571) translate(0 -1502.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<filter id="blur14" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+<clipPath id="clip15"><rect x="0" y="1291.8" width="1440" height="125"/></clipPath>
+<radialGradient id="gy16" gradientUnits="userSpaceOnUse" cx="1267.2" cy="670.8" r="900" gradientTransform="translate(0 670.8) scale(1 0.5777800000000001) translate(0 -670.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go17" gradientUnits="userSpaceOnUse" cx="-72" cy="1687.8" r="700" gradientTransform="translate(0 1687.8) scale(1 0.68571) translate(0 -1687.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<clipPath id="clip18"><rect x="0" y="1492.8" width="1440" height="125"/></clipPath>
+<radialGradient id="gy19" gradientUnits="userSpaceOnUse" cx="1267.2" cy="871.8" r="900" gradientTransform="translate(0 871.8) scale(1 0.5777800000000001) translate(0 -871.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go20" gradientUnits="userSpaceOnUse" cx="-72" cy="1888.8" r="700" gradientTransform="translate(0 1888.8) scale(1 0.68571) translate(0 -1888.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<clipPath id="clip21"><rect x="0" y="1677.8" width="1440" height="90"/></clipPath>
+<radialGradient id="gy22" gradientUnits="userSpaceOnUse" cx="1267.2" cy="991.8" r="900" gradientTransform="translate(0 991.8) scale(1 0.5777800000000001) translate(0 -991.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go23" gradientUnits="userSpaceOnUse" cx="-72" cy="2008.8" r="700" gradientTransform="translate(0 2008.8) scale(1 0.68571) translate(0 -2008.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="tint24" gradientUnits="userSpaceOnUse" cx="1280" cy="1246.3" r="420" gradientTransform="translate(0 1246.3) scale(1 0.5714) translate(0 -1246.3)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.06"/><stop offset="0.7" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<clipPath id="clip25"><rect x="0" y="1827.8" width="1440" height="90"/></clipPath>
+<radialGradient id="gy26" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1141.8" r="900" gradientTransform="translate(0 1141.8) scale(1 0.5777800000000001) translate(0 -1141.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go27" gradientUnits="userSpaceOnUse" cx="-72" cy="2158.8" r="700" gradientTransform="translate(0 2158.8) scale(1 0.68571) translate(0 -2158.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="tint28" gradientUnits="userSpaceOnUse" cx="1280" cy="1396.3" r="420" gradientTransform="translate(0 1396.3) scale(1 0.5714) translate(0 -1396.3)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.06"/><stop offset="0.7" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<clipPath id="clip29"><rect x="0" y="1977.8" width="1440" height="98"/></clipPath>
+<radialGradient id="gy30" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1742.8" r="900" gradientTransform="translate(0 1742.8) scale(1 0.5777800000000001) translate(0 -1742.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go31" gradientUnits="userSpaceOnUse" cx="-72" cy="2759.8" r="700" gradientTransform="translate(0 2759.8) scale(1 0.68571) translate(0 -2759.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="tint32" gradientUnits="userSpaceOnUse" cx="1280" cy="1997.3" r="420" gradientTransform="translate(0 1997.3) scale(1 0.5714) translate(0 -1997.3)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.06"/><stop offset="0.7" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<clipPath id="clip33"><rect x="0" y="2135.8" width="1440" height="98"/></clipPath>
+<radialGradient id="gy34" gradientUnits="userSpaceOnUse" cx="1267.2" cy="1900.8" r="900" gradientTransform="translate(0 1900.8) scale(1 0.5777800000000001) translate(0 -1900.8)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.16"/><stop offset="0.6" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+<radialGradient id="go35" gradientUnits="userSpaceOnUse" cx="-72" cy="2917.8" r="700" gradientTransform="translate(0 2917.8) scale(1 0.68571) translate(0 -2917.8)"><stop offset="0" stop-color="#FF9F1C" stop-opacity="0.09"/><stop offset="0.55" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
+<radialGradient id="tint36" gradientUnits="userSpaceOnUse" cx="1280" cy="2155.3" r="420" gradientTransform="translate(0 2155.3) scale(1 0.5714) translate(0 -2155.3)"><stop offset="0" stop-color="#F2B705" stop-opacity="0.06"/><stop offset="0.7" stop-color="#F2B705" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="2558.8" fill="#151517"/>
+<rect x="0" y="0" width="1440" height="76" fill="#151517"/>
+<text x="16" y="26" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 01 default: Home at the top, below the nav</text>
+<text x="16" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">The h1 is the page's only level-one heading. Copy left, &quot;currently building&quot; panel right, vertically centered. Row 02 detail updated (no Nx). [PLACEHOLDER] and [DATE] stay until Phase 3. New, not in the</text>
+<text x="16" y="61" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">canvas: text-wrap: balance on the h1 keeps &quot;C# and .NET.&quot; together.</text>
+<g clip-path="url(#clip1)"><rect x="0" y="76" width="1440" height="785.8" fill="#0E0E0C"/>
+<rect x="0" y="76" width="1440" height="785.8" fill="url(#gy2)"/>
+<rect x="0" y="76" width="1440" height="785.8" fill="url(#go3)"/>
+<rect x="0" y="76" width="1440" height="73" fill="#0E0E0C" fill-opacity="0.74"/>
+<rect x="0" y="148" width="1440" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<rect x="160" y="99" width="26" height="26" rx="7" fill="#F2B705"/>
+<text x="166.5" y="116" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LC</text>
+<text x="196" y="116.5" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">LAWRENCE</text>
+<text x="282.4" y="116.5" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="15" letter-spacing="1.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">CAUDLE</text>
+<text x="272.8" y="116.5" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="15" letter-spacing="1.5" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">_</text>
+<text x="977.2" y="117.5" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">About</text>
+<text x="1046.3" y="117.5" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Projects</text>
+<text y="116.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1130.8">Blog -</tspan><tspan x="1177.6">&gt;</tspan></text>
+<text x="1211.5" y="117.5" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Contact</text>
+<text x="160" y="259" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" letter-spacing="0.52" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// software engineer, C#/.NET</text>
+<text x="160" y="343.8" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="64" letter-spacing="-1.28" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">I build reliable</text>
+<text x="160" y="410.3" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="64" letter-spacing="-1.28" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">software with</text>
+<text x="160" y="476.9" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="64" letter-spacing="-1.28" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C# and .NET.</text>
+<text x="160" y="532.4" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="20" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">I'm Lawrence Caudle, a C#/.NET software engineer. I build</text>
+<text x="160" y="564.4" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="20" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">web APIs, learning tools and the sites you're reading now,</text>
+<text x="160" y="596.4" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="20" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">with a focus on async code and testable design. I came to</text>
+<text x="160" y="628.4" font-family="Inter, system-ui, sans-serif" font-weight="400" font-size="20" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">software by way of agriculture and education.</text>
+<rect x="160" y="665.4" width="175.1" height="44" rx="12" fill="#F2B705"/>
+<text y="692.9" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="179">See my projects -</tspan><tspan x="306">&gt;</tspan></text>
+<rect x="347.1" y="665.4" width="96.3" height="44" rx="12" fill="#232327"/>
+<rect x="347.6" y="665.9" width="95.3" height="43" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<text x="366.1" y="692.9" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Resume</text>
+<text y="692.9" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="474.3">Read the blog -</tspan><tspan x="584.4">&gt;</tspan></text>
+<text x="206.8" y="748.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C#/.NET, web APIs, testing</text>
+<text x="160" y="748.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="13" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Focus</text>
+<text x="494" y="748.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">software engineering roles</text>
+<text x="431.6" y="748.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="13" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Open to</text>
+<text x="230.2" y="776.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">[PLACEHOLDER: city, state]</text>
+<text x="160" y="776.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="13" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Based in</text>
+<rect x="791.3" y="259.5" width="488.7" height="509.8" rx="20" fill="#060605" fill-opacity="0.5" filter="url(#blur4)"/>
+<rect x="809.3" y="290.5" width="452.7" height="473.8" rx="2" fill="#060605" fill-opacity="0.8" filter="url(#blur5)"/>
+<rect x="791.3" y="258.5" width="488.7" height="509.8" rx="20" fill="#1B1B1E"/>
+<rect x="791.3" y="258.5" width="488.7" height="509.8" rx="20" fill="url(#tint6)"/>
+<rect x="791.8" y="259" width="487.7" height="508.8" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+<rect x="792.3" y="259.5" width="486.7" height="57" fill="#FFFFFF" fill-opacity="0.02"/>
+<rect x="792.3" y="315.5" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="291.1" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" letter-spacing="0.52" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// currently building</text>
+<text x="982.6" y="291.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">now.log</text>
+<rect x="1193.5" y="271.5" width="71.5" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.04"/>
+<rect x="1194" y="272" width="70.5" height="31" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1209.5" cy="287.5" r="6" fill="#F2B705" fill-opacity="0.18"/>
+<circle cx="1209.5" cy="287.5" r="3" fill="#F2B705"/>
+<text x="1219.5" y="291.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="12.5" letter-spacing="0.125" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Live</text>
+<g fill="#FFFFFF" fill-opacity="0.03"><rect x="792.3" y="701.3" width="486.7" height="1"/><rect x="792.3" y="673.3" width="486.7" height="1"/><rect x="792.3" y="645.3" width="486.7" height="1"/><rect x="792.3" y="617.3" width="486.7" height="1"/><rect x="792.3" y="589.3" width="486.7" height="1"/><rect x="792.3" y="561.3" width="486.7" height="1"/><rect x="792.3" y="533.3" width="486.7" height="1"/><rect x="792.3" y="505.3" width="486.7" height="1"/><rect x="792.3" y="477.3" width="486.7" height="1"/><rect x="792.3" y="449.3" width="486.7" height="1"/><rect x="792.3" y="421.3" width="486.7" height="1"/><rect x="792.3" y="393.3" width="486.7" height="1"/><rect x="792.3" y="365.3" width="486.7" height="1"/><rect x="792.3" y="337.3" width="486.7" height="1"/></g>
+<rect x="792.3" y="419.2" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="351.5" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">01</text>
+<text x="860.3" y="352.5" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Phase 1 DSA textbook</text>
+<text x="860.3" y="377.2" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C# lessons + interactive React app. Big O,</text>
+<text x="860.3" y="397.2" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">arrays and hash maps, stacks and queues.</text>
+<rect x="1218.5" y="337.5" width="40.5" height="25" rx="6" fill="#F2B705" fill-opacity="0.12"/>
+<rect x="1219" y="338" width="39.5" height="24" rx="5.5" fill="none" stroke="#F2B705" stroke-opacity="0.32" stroke-width="1"/>
+<text x="1227.5" y="353.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NOW</text>
+<rect x="792.3" y="518.9" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="451.2" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">02</text>
+<text x="860.3" y="452.2" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">blog.lawrencecaudle.com</text>
+<text x="860.3" y="476.9" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Angular front end on a .NET Web API,</text>
+<text x="860.3" y="496.9" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">sharing one design system with this site.</text>
+<rect x="1188.6" y="437.2" width="70.4" height="25" rx="6" fill="#FF9F1C" fill-opacity="0.12"/>
+<rect x="1189.1" y="437.7" width="69.4" height="24" rx="5.5" fill="none" stroke="#FF9F1C" stroke-opacity="0.36" stroke-width="1"/>
+<text x="1197.6" y="453.2" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#FF9F1C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">ONGOING</text>
+<rect x="792.3" y="618.6" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="550.9" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">03</text>
+<text x="860.3" y="551.9" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C++ self-study curriculum</text>
+<text x="860.3" y="576.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Systems-language study, written out as</text>
+<text x="860.3" y="596.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Obsidian, GitHub markdown and .docx.</text>
+<rect x="1188.6" y="536.9" width="70.4" height="25" rx="6" fill="#FF9F1C" fill-opacity="0.12"/>
+<rect x="1189.1" y="537.4" width="69.4" height="24" rx="5.5" fill="none" stroke="#FF9F1C" stroke-opacity="0.36" stroke-width="1"/>
+<text x="1197.6" y="552.9" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#FF9F1C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">ONGOING</text>
+<text x="812.3" y="650.6" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">04</text>
+<text x="860.3" y="651.6" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Roadmap phase 2: memory and runtime</text>
+<text x="860.3" y="676.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Queued after Phase 1 DSA wraps.</text>
+<rect x="1211.6" y="637.1" width="46.9" height="24" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1220.1" y="652.6" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#B4B7BD" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NEXT</text>
+<rect x="792.3" y="702.3" width="486.7" height="65" fill="#FFFFFF" fill-opacity="0.016"/>
+<rect x="792.3" y="702.3" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="739.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" letter-spacing="0.125" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">updated [DATE]</text>
+<text y="740.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="14" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1141.4">Build notes -</tspan><tspan x="1250.6">&gt;</tspan></text>
+<rect x="1141.4" y="744.3" width="117.6" height="2" fill="#FF9F1C"/></g>
+<rect x="0" y="861.8125" width="1440" height="60" fill="#151517"/>
+<text y="887.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">// 02 hover: See my projects -</tspan><tspan x="257.8">&gt; (primary)</tspan></text>
+<text x="16" y="906.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">background #F7C51F, orange glow 0 10px 28px -10px rgba(255,159,28,0.55), lifts 2px. Transition 0.2s on named properties; reduced motion: no lift.</text>
+<g clip-path="url(#clip7)"><rect x="0" y="921.8" width="1440" height="125" fill="#0E0E0C"/>
+<rect x="0" y="921.8" width="1440" height="125" fill="url(#gy8)"/>
+<rect x="0" y="921.8" width="1440" height="125" fill="url(#go9)"/>
+<rect x="170" y="980.3" width="155.1" height="24" rx="2" fill="#FF9F1C" fill-opacity="0.55" filter="url(#blur10)"/>
+<rect x="160" y="960.3" width="175.1" height="44" rx="12" fill="#F7C51F"/>
+<text y="987.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="179">See my projects -</tspan><tspan x="306">&gt;</tspan></text>
+<rect x="347.1" y="962.3" width="96.3" height="44" rx="12" fill="#232327"/>
+<rect x="347.6" y="962.8" width="95.3" height="43" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<text x="366.1" y="989.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Resume</text>
+<text y="989.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="474.3">Read the blog -</tspan><tspan x="584.4">&gt;</tspan></text></g>
+<rect x="0" y="1046.8125" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1072.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 03 hover: Resume (secondary)</text>
+<text x="16" y="1091.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">border rgba(242,183,5,0.45), soft yellow shadow below, lifts 2px.</text>
+<g clip-path="url(#clip11)"><rect x="0" y="1106.8" width="1440" height="125" fill="#0E0E0C"/>
+<rect x="0" y="1106.8" width="1440" height="125" fill="url(#gy12)"/>
+<rect x="0" y="1106.8" width="1440" height="125" fill="url(#go13)"/>
+<rect x="160" y="1147.3" width="175.1" height="44" rx="12" fill="#F2B705"/>
+<text y="1174.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="179">See my projects -</tspan><tspan x="306">&gt;</tspan></text>
+<rect x="361.1" y="1169.3" width="68.3" height="16" rx="0" fill="#F2B705" fill-opacity="0.35" filter="url(#blur14)"/>
+<rect x="347.1" y="1145.3" width="96.3" height="44" rx="12" fill="#232327"/>
+<rect x="347.6" y="1145.8" width="95.3" height="43" rx="11.5" fill="none" stroke="#F2B705" stroke-opacity="0.45" stroke-width="1"/>
+<text x="366.1" y="1172.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Resume</text>
+<text y="1174.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="474.3">Read the blog -</tspan><tspan x="584.4">&gt;</tspan></text></g>
+<rect x="0" y="1231.8125" width="1440" height="60" fill="#151517"/>
+<text y="1257.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">// 04 hover: Read the blog -</tspan><tspan x="241.7">&gt; (ghost, external)</tspan></text>
+<text x="16" y="1276.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">fill rgba(255,255,255,0.05), text #F2F2EE, lifts 2px. Opens a new tab; screen readers hear &quot;(external site, opens in a new tab)&quot;.</text>
+<g clip-path="url(#clip15)"><rect x="0" y="1291.8" width="1440" height="125" fill="#0E0E0C"/>
+<rect x="0" y="1291.8" width="1440" height="125" fill="url(#gy16)"/>
+<rect x="0" y="1291.8" width="1440" height="125" fill="url(#go17)"/>
+<rect x="160" y="1332.3" width="175.1" height="44" rx="12" fill="#F2B705"/>
+<text y="1359.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="179">See my projects -</tspan><tspan x="306">&gt;</tspan></text>
+<rect x="347.1" y="1332.3" width="96.3" height="44" rx="12" fill="#232327"/>
+<rect x="347.6" y="1332.8" width="95.3" height="43" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<text x="366.1" y="1359.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Resume</text>
+<rect x="455.3" y="1330.3" width="158.2" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.05"/>
+<text y="1357.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="474.3">Read the blog -</tspan><tspan x="584.4">&gt;</tspan></text></g>
+<rect x="0" y="1416.8125" width="1440" height="76" fill="#151517"/>
+<text y="1442.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">// 05 keyboard focus: See my projects -</tspan><tspan x="330.3">&gt;</tspan></text>
+<text y="1461.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">global ring: 2px #F2B705 outline, 3px offset, follows the 12px radius. Same ring on Resume and Read the blog -</tspan><tspan x="775">&gt;. Mouse clicks show no ring.</tspan></text>
+<text y="1477.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">Tab order after the nav: See my projects -</tspan><tspan x="305.8">&gt;, Resume, Read the blog -</tspan><tspan x="485.2">&gt;, Build notes -</tspan><tspan x="595.6">&gt;.</tspan></text>
+<g clip-path="url(#clip18)"><rect x="0" y="1492.8" width="1440" height="125" fill="#0E0E0C"/>
+<rect x="0" y="1492.8" width="1440" height="125" fill="url(#gy19)"/>
+<rect x="0" y="1492.8" width="1440" height="125" fill="url(#go20)"/>
+<rect x="160" y="1533.3" width="175.1" height="44" rx="12" fill="#F2B705"/>
+<rect x="156" y="1529.3" width="183.1" height="52" rx="16" fill="none" stroke="#F2B705" stroke-width="2"/>
+<text y="1560.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#0E0E0C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="179">See my projects -</tspan><tspan x="306">&gt;</tspan></text>
+<rect x="347.1" y="1533.3" width="96.3" height="44" rx="12" fill="#232327"/>
+<rect x="347.6" y="1533.8" width="95.3" height="43" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<text x="366.1" y="1560.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Resume</text>
+<text y="1560.8" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="474.3">Read the blog -</tspan><tspan x="584.4">&gt;</tspan></text></g>
+<rect x="0" y="1617.8125" width="1440" height="60" fill="#151517"/>
+<text y="1643.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">// 06 hover: Build notes -</tspan><tspan x="225.6">&gt; (panel footer link)</tspan></text>
+<text x="16" y="1662.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">.lc-link hover: text #FF9F1C; the orange underline stays. 44px tall hit area.</text>
+<g clip-path="url(#clip21)"><rect x="0" y="1677.8" width="1440" height="90" fill="#0E0E0C"/>
+<rect x="0" y="1677.8" width="1440" height="90" fill="url(#gy22)"/>
+<rect x="0" y="1677.8" width="1440" height="90" fill="url(#go23)"/>
+<rect x="791.3" y="1247.3" width="488.7" height="509.8" rx="20" fill="#060605" fill-opacity="0.5" filter="url(#blur4)"/>
+<rect x="809.3" y="1278.3" width="452.7" height="473.8" rx="2" fill="#060605" fill-opacity="0.8" filter="url(#blur5)"/>
+<rect x="791.3" y="1246.3" width="488.7" height="509.8" rx="20" fill="#1B1B1E"/>
+<rect x="791.3" y="1246.3" width="488.7" height="509.8" rx="20" fill="url(#tint24)"/>
+<rect x="791.8" y="1246.8" width="487.7" height="508.8" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+<circle cx="1209.5" cy="1275.3" r="6" fill="#F2B705" fill-opacity="0.18"/>
+<circle cx="1209.5" cy="1275.3" r="3" fill="#F2B705"/>
+<g fill="#FFFFFF" fill-opacity="0.03"><rect x="792.3" y="1689.1" width="486.7" height="1"/><rect x="792.3" y="1661.1" width="486.7" height="1"/><rect x="792.3" y="1633.1" width="486.7" height="1"/><rect x="792.3" y="1605.1" width="486.7" height="1"/><rect x="792.3" y="1577.1" width="486.7" height="1"/><rect x="792.3" y="1549.1" width="486.7" height="1"/><rect x="792.3" y="1521.1" width="486.7" height="1"/><rect x="792.3" y="1493.1" width="486.7" height="1"/><rect x="792.3" y="1465.1" width="486.7" height="1"/><rect x="792.3" y="1437.1" width="486.7" height="1"/><rect x="792.3" y="1409.1" width="486.7" height="1"/><rect x="792.3" y="1381.1" width="486.7" height="1"/><rect x="792.3" y="1353.1" width="486.7" height="1"/><rect x="792.3" y="1325.1" width="486.7" height="1"/></g>
+<text x="860.3" y="1584.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Obsidian, GitHub markdown and .docx.</text>
+<text x="812.3" y="1638.4" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">04</text>
+<text x="860.3" y="1639.4" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Roadmap phase 2: memory and runtime</text>
+<text x="860.3" y="1664.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Queued after Phase 1 DSA wraps.</text>
+<rect x="1211.6" y="1624.9" width="46.9" height="24" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1220.1" y="1640.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#B4B7BD" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NEXT</text>
+<rect x="792.3" y="1690.1" width="486.7" height="65" fill="#FFFFFF" fill-opacity="0.016"/>
+<rect x="792.3" y="1690.1" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="1727.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" letter-spacing="0.125" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">updated [DATE]</text>
+<text y="1728.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="14" fill="#FF9F1C" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1141.4">Build notes -</tspan><tspan x="1250.6">&gt;</tspan></text>
+<rect x="1141.4" y="1732.1" width="117.6" height="2" fill="#FF9F1C"/></g>
+<rect x="0" y="1767.8125" width="1440" height="60" fill="#151517"/>
+<text y="1793.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">// 07 keyboard focus: Build notes -</tspan><tspan x="298.1">&gt;</tspan></text>
+<text x="16" y="1812.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">ring 2px #F2B705 at 3px, radius 4px from .lc-link. Opens the blog in a new tab (&quot;on the blog, opens in a new tab&quot;).</text>
+<g clip-path="url(#clip25)"><rect x="0" y="1827.8" width="1440" height="90" fill="#0E0E0C"/>
+<rect x="0" y="1827.8" width="1440" height="90" fill="url(#gy26)"/>
+<rect x="0" y="1827.8" width="1440" height="90" fill="url(#go27)"/>
+<rect x="791.3" y="1397.3" width="488.7" height="509.8" rx="20" fill="#060605" fill-opacity="0.5" filter="url(#blur4)"/>
+<rect x="809.3" y="1428.3" width="452.7" height="473.8" rx="2" fill="#060605" fill-opacity="0.8" filter="url(#blur5)"/>
+<rect x="791.3" y="1396.3" width="488.7" height="509.8" rx="20" fill="#1B1B1E"/>
+<rect x="791.3" y="1396.3" width="488.7" height="509.8" rx="20" fill="url(#tint28)"/>
+<rect x="791.8" y="1396.8" width="487.7" height="508.8" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+<circle cx="1209.5" cy="1425.3" r="6" fill="#F2B705" fill-opacity="0.18"/>
+<circle cx="1209.5" cy="1425.3" r="3" fill="#F2B705"/>
+<g fill="#FFFFFF" fill-opacity="0.03"><rect x="792.3" y="1839.1" width="486.7" height="1"/><rect x="792.3" y="1811.1" width="486.7" height="1"/><rect x="792.3" y="1783.1" width="486.7" height="1"/><rect x="792.3" y="1755.1" width="486.7" height="1"/><rect x="792.3" y="1727.1" width="486.7" height="1"/><rect x="792.3" y="1699.1" width="486.7" height="1"/><rect x="792.3" y="1671.1" width="486.7" height="1"/><rect x="792.3" y="1643.1" width="486.7" height="1"/><rect x="792.3" y="1615.1" width="486.7" height="1"/><rect x="792.3" y="1587.1" width="486.7" height="1"/><rect x="792.3" y="1559.1" width="486.7" height="1"/><rect x="792.3" y="1531.1" width="486.7" height="1"/><rect x="792.3" y="1503.1" width="486.7" height="1"/><rect x="792.3" y="1475.1" width="486.7" height="1"/></g>
+<text x="860.3" y="1734.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Obsidian, GitHub markdown and .docx.</text>
+<text x="812.3" y="1788.4" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">04</text>
+<text x="860.3" y="1789.4" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Roadmap phase 2: memory and runtime</text>
+<text x="860.3" y="1814.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Queued after Phase 1 DSA wraps.</text>
+<rect x="1211.6" y="1774.9" width="46.9" height="24" rx="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1220.1" y="1790.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#B4B7BD" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NEXT</text>
+<rect x="792.3" y="1840.1" width="486.7" height="65" fill="#FFFFFF" fill-opacity="0.016"/>
+<rect x="792.3" y="1840.1" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="1877.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" letter-spacing="0.125" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">updated [DATE]</text>
+<rect x="1137.4" y="1847.1" width="125.6" height="52" rx="8" fill="none" stroke="#F2B705" stroke-width="2"/>
+<text y="1878.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="14" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="1141.4">Build notes -</tspan><tspan x="1250.6">&gt;</tspan></text>
+<rect x="1141.4" y="1882.1" width="117.6" height="2" fill="#FF9F1C"/></g>
+<rect x="0" y="1917.8125" width="1440" height="60" fill="#151517"/>
+<text x="16" y="1943.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 08 Live pill, motion on: pulse at its widest</text>
+<text x="16" y="1962.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">the dot's ring grows from 3px at 18% to 6px at 4% and back, every 2.4s (lc-pulse). Frame 01 shows the resting ring.</text>
+<g clip-path="url(#clip29)"><rect x="0" y="1977.8" width="1440" height="98" fill="#0E0E0C"/>
+<rect x="0" y="1977.8" width="1440" height="98" fill="url(#gy30)"/>
+<rect x="0" y="1977.8" width="1440" height="98" fill="url(#go31)"/>
+<rect x="791.3" y="1998.3" width="488.7" height="509.8" rx="20" fill="#060605" fill-opacity="0.5" filter="url(#blur4)"/>
+<rect x="809.3" y="2029.3" width="452.7" height="473.8" rx="2" fill="#060605" fill-opacity="0.8" filter="url(#blur5)"/>
+<rect x="791.3" y="1997.3" width="488.7" height="509.8" rx="20" fill="#1B1B1E"/>
+<rect x="791.3" y="1997.3" width="488.7" height="509.8" rx="20" fill="url(#tint32)"/>
+<rect x="791.8" y="1997.8" width="487.7" height="508.8" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+<rect x="792.3" y="1998.3" width="486.7" height="57" fill="#FFFFFF" fill-opacity="0.02"/>
+<rect x="792.3" y="2054.3" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="2029.9" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" letter-spacing="0.52" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// currently building</text>
+<text x="982.6" y="2030.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">now.log</text>
+<rect x="1193.5" y="2010.3" width="71.5" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.04"/>
+<rect x="1194" y="2010.8" width="70.5" height="31" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1209.5" cy="2026.3" r="9" fill="#F2B705" fill-opacity="0.04"/>
+<circle cx="1209.5" cy="2026.3" r="3" fill="#F2B705"/>
+<text x="1219.5" y="2030.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="12.5" letter-spacing="0.125" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Live</text>
+<g fill="#FFFFFF" fill-opacity="0.03"><rect x="792.3" y="2440.1" width="486.7" height="1"/><rect x="792.3" y="2412.1" width="486.7" height="1"/><rect x="792.3" y="2384.1" width="486.7" height="1"/><rect x="792.3" y="2356.1" width="486.7" height="1"/><rect x="792.3" y="2328.1" width="486.7" height="1"/><rect x="792.3" y="2300.1" width="486.7" height="1"/><rect x="792.3" y="2272.1" width="486.7" height="1"/><rect x="792.3" y="2244.1" width="486.7" height="1"/><rect x="792.3" y="2216.1" width="486.7" height="1"/><rect x="792.3" y="2188.1" width="486.7" height="1"/><rect x="792.3" y="2160.1" width="486.7" height="1"/><rect x="792.3" y="2132.1" width="486.7" height="1"/><rect x="792.3" y="2104.1" width="486.7" height="1"/><rect x="792.3" y="2076.1" width="486.7" height="1"/></g>
+<text x="812.3" y="2090.3" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">01</text>
+<text x="860.3" y="2091.3" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Phase 1 DSA textbook</text>
+<text x="860.3" y="2116" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C# lessons + interactive React app. Big O,</text>
+<rect x="1218.5" y="2076.3" width="40.5" height="25" rx="6" fill="#F2B705" fill-opacity="0.12"/>
+<rect x="1219" y="2076.8" width="39.5" height="24" rx="5.5" fill="none" stroke="#F2B705" stroke-opacity="0.32" stroke-width="1"/>
+<text x="1227.5" y="2092.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NOW</text></g>
+<rect x="0" y="2075.8125" width="1440" height="60" fill="#151517"/>
+<text x="16" y="2101.8" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" letter-spacing="0.5" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// 09 reduced motion (prefers-reduced-motion: reduce)</text>
+<text x="16" y="2120.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#A9ACB3" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">no pulse (the ring stays at 3px, 18%), no hover lift, no fades: states switch at once. Otherwise identical to frame 01.</text>
+<g clip-path="url(#clip33)"><rect x="0" y="2135.8" width="1440" height="98" fill="#0E0E0C"/>
+<rect x="0" y="2135.8" width="1440" height="98" fill="url(#gy34)"/>
+<rect x="0" y="2135.8" width="1440" height="98" fill="url(#go35)"/>
+<rect x="791.3" y="2156.3" width="488.7" height="509.8" rx="20" fill="#060605" fill-opacity="0.5" filter="url(#blur4)"/>
+<rect x="809.3" y="2187.3" width="452.7" height="473.8" rx="2" fill="#060605" fill-opacity="0.8" filter="url(#blur5)"/>
+<rect x="791.3" y="2155.3" width="488.7" height="509.8" rx="20" fill="#1B1B1E"/>
+<rect x="791.3" y="2155.3" width="488.7" height="509.8" rx="20" fill="url(#tint36)"/>
+<rect x="791.8" y="2155.8" width="487.7" height="508.8" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+<rect x="792.3" y="2156.3" width="486.7" height="57" fill="#FFFFFF" fill-opacity="0.02"/>
+<rect x="792.3" y="2212.3" width="486.7" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+<text x="812.3" y="2187.9" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" letter-spacing="0.52" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// currently building</text>
+<text x="982.6" y="2188.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">now.log</text>
+<rect x="1193.5" y="2168.3" width="71.5" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.04"/>
+<rect x="1194" y="2168.8" width="70.5" height="31" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1209.5" cy="2184.3" r="6" fill="#F2B705" fill-opacity="0.18"/>
+<circle cx="1209.5" cy="2184.3" r="3" fill="#F2B705"/>
+<text x="1219.5" y="2188.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="12.5" letter-spacing="0.125" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Live</text>
+<g fill="#FFFFFF" fill-opacity="0.03"><rect x="792.3" y="2598.1" width="486.7" height="1"/><rect x="792.3" y="2570.1" width="486.7" height="1"/><rect x="792.3" y="2542.1" width="486.7" height="1"/><rect x="792.3" y="2514.1" width="486.7" height="1"/><rect x="792.3" y="2486.1" width="486.7" height="1"/><rect x="792.3" y="2458.1" width="486.7" height="1"/><rect x="792.3" y="2430.1" width="486.7" height="1"/><rect x="792.3" y="2402.1" width="486.7" height="1"/><rect x="792.3" y="2374.1" width="486.7" height="1"/><rect x="792.3" y="2346.1" width="486.7" height="1"/><rect x="792.3" y="2318.1" width="486.7" height="1"/><rect x="792.3" y="2290.1" width="486.7" height="1"/><rect x="792.3" y="2262.1" width="486.7" height="1"/><rect x="792.3" y="2234.1" width="486.7" height="1"/></g>
+<text x="812.3" y="2248.3" font-family="'Share Tech Mono', 'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="13" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">01</text>
+<text x="860.3" y="2249.3" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="15.5" fill="#F2F2EE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">Phase 1 DSA textbook</text>
+<text x="860.3" y="2274" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="400" font-size="12.5" fill="#8A8D94" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">C# lessons + interactive React app. Big O,</text>
+<rect x="1218.5" y="2234.3" width="40.5" height="25" rx="6" fill="#F2B705" fill-opacity="0.12"/>
+<rect x="1219" y="2234.8" width="39.5" height="24" rx="5.5" fill="none" stroke="#F2B705" stroke-opacity="0.32" stroke-width="1"/>
+<text x="1227.5" y="2250.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="500" font-size="11" letter-spacing="0.88" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">NOW</text></g>
+<rect x="0" y="2233.8125" width="1440" height="230" fill="#151517"/>
+<text x="16" y="2259.8125" font-family="'Share Tech Mono', 'JetBrains Mono', monospace" font-size="14" fill="#F2B705" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">// spec</text>
+<text y="2281.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">viewport 1440px | container max 1200px | gutter 40px | content 160 -</tspan><tspan x="485.2">&gt; 1280 (1120px) | nav 73px tall, hero starts at y 73</tspan></text>
+<text x="16" y="2300.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">.lc-hero: grid minmax(0, 1.08fr) minmax(0, 0.92fr) = 573.688px 488.719px; gap 57.6px (clamp(2rem, 4vw, 4rem)); align-items center</text>
+<text x="16" y="2319.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">padding-block 96px 80px (clamp(3.5rem, 7vw, 6rem) clamp(3rem, 6vw, 5rem)) | hero height 712.8px | panel 488.7 x 509.8px</text>
+<text x="16" y="2338.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">copy column: flex column, gap 22px | label Share Tech Mono 13px #F2B705 | h1 .lc-display Inter 800 64px (clamp(40px, 5.2vw, 64px)), line-height 1.04, -0.02em, #F2F2EE | lead Inter 400 20px (clamp(17px,</text>
+<text x="16" y="2357.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">1.6vw, 20px)), line-height 1.6, #C7C9CE</text>
+<text x="16" y="2376.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">actions: flex wrap, gap 12px, margin-top 6px | .lc-btn 44px tall, padding 0 18px, radius 12, Inter 600 15px | primary #F2B705 on #0E0E0C | secondary #232327, border rgba(255,255,255,0.11) | ghost</text>
+<text x="16" y="2395.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">transparent, #C7C9CE</text>
+<text x="16" y="2414.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">facts: flex wrap, gap 10px 22px | JetBrains Mono 13px #8A8D94, the bold word 500 #C7C9CE</text>
+<text x="16" y="2433.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">panel: .lc-card (Surface 1, radius 20, padding 0, overflow hidden) | bar padding 12px 14px 12px 20px, fill rgba(255,255,255,0.02), 1px border bottom | Live pill 32px tall, dot 6px #F2B705 with 3px ring</text>
+<text x="16" y="2452.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">at 18%</text>
+<text x="16" y="2471.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">rows: grid 34px 1fr auto, gap 14px, padding 16px 20px | index Share Tech Mono 13px #8A8D94 | title Inter 600 15.5px #F2F2EE | detail JetBrains Mono 12.5px #8A8D94 | scan lines 1px every 28px at 3% white</text>
+<text x="16" y="2490.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">tags: JetBrains Mono 500 11px, 0.08em, uppercase, padding 6px 8px, radius 6 | Now #F2B705 on 12% yellow | Ongoing #FF9F1C on 12% orange | Next #B4B7BD, dashed border | footer padding 10px 20px, Build</text>
+<text y="2509.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0"><tspan x="16">notes -</tspan><tspan x="64.3">&gt; JetBrains Mono 500 14px, 44px tall, 2px #FF9F1C underline at 4px</tspan></text>
+<text x="16" y="2528.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">contrast: lead 11.7:1 on bg; facts muted 5.8:1 on bg; row detail and index muted 5.2:1 on Surface 1; Now tag 7.4:1, Ongoing 6.7:1, Next 8.5:1 on their fills; on-primary 10.6:1 on yellow; ring 10.6:1 on</text>
+<text x="16" y="2547.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#C7C9CE" style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">bg</text>
+</svg>
