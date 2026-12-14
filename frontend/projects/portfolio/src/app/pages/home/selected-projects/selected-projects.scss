@@ -1,0 +1,10 @@
+// A component's host element is inline by default.
+:host {
+  display: block;
+}
+
+// Less space on top than other sections: the hero's bottom padding already
+// separates them (2rem, as in the canvas).
+.lc-section {
+  padding-top: 2rem;
+}

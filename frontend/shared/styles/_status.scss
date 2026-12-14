@@ -22,6 +22,24 @@
   background: currentColor;
 }
 
+// In progress: orange, with a faint ring around the dot.
+.lc-status--progress {
+  border: 1px solid var(--lc-accent-line);
+  background: var(--lc-accent-soft);
+  color: var(--lc-accent);
+}
+
+.lc-status--progress::before {
+  box-shadow: 0 0 0 3px rgba(255, 159, 28, 0.18);
+}
+
+// Shipped (blog: Published): yellow.
+.lc-status--published {
+  border: 1px solid rgba(242, 183, 5, 0.32);
+  background: var(--lc-primary-soft);
+  color: var(--lc-primary);
+}
+
 // Larger and not uppercase: it reads as a live readout, not a tag.
 .lc-status--live {
   min-height: 32px;

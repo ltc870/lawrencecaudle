@@ -1,0 +1,20 @@
+@use 'breakpoints';
+
+.lc-section {
+  padding-block: var(--lc-section-y);
+}
+
+// One column on phones, two above 720px, three above 1080px.
+.lc-grid-3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--lc-gap);
+
+  @include breakpoints.above(720px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoints.above(1080px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

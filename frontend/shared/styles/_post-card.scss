@@ -1,0 +1,73 @@
+// Card with an image area on top and a body below; the title link covers the whole card.
+// Shared by lc-project-card and, later, the blog's post cards.
+
+.lc-post-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.lc-post-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+  padding: var(--lc-card-pad);
+}
+
+.lc-post-card__title {
+  margin: 0;
+  font: 700 22px/1.25 var(--lc-font-sans);
+  letter-spacing: -0.015em;
+  color: var(--lc-text);
+}
+
+.lc-post-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+// Stretches the link over the whole card, so a click anywhere opens it.
+.lc-post-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+// The ring goes around the card instead of the title text.
+.lc-post-card__link:focus-visible {
+  outline: none;
+}
+
+.lc-post-card:has(.lc-post-card__link:focus-visible) {
+  outline: 2px solid var(--lc-primary);
+  outline-offset: 3px;
+}
+
+.lc-post-card:hover {
+  border-color: var(--lc-border-hot);
+  background:
+    radial-gradient(420px 240px at 100% 0%, rgba(242, 183, 5, 0.1), transparent 70%),
+    var(--lc-surface-2);
+  box-shadow: var(--lc-shadow-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lc-post-card {
+    transition-property: border-color, box-shadow, transform;
+    transition-duration: var(--lc-duration);
+    transition-timing-function: var(--lc-ease);
+  }
+
+  .lc-post-card:hover {
+    transform: translateY(var(--lc-lift));
+  }
+
+  .lc-post-card:active {
+    transform: translateY(0);
+  }
+}

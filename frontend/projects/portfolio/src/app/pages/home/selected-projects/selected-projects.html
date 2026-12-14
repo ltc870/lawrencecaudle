@@ -1,0 +1,17 @@
+@if (featuredProjects.length >= 1) {
+  <section class="lc-section" aria-labelledby="projects-title">
+    <div class="lc-container">
+      <lc-section-header
+        label="selected projects"
+        heading="Things I've built, and things I'm building"
+        headingId="projects-title"
+        [action]="viewAllAction"
+      />
+      <div class="lc-grid-3">
+        @for (project of featuredProjects; track project.slug) {
+          <lc-project-card [project]="project" />
+        }
+      </div>
+    </div>
+  </section>
+}

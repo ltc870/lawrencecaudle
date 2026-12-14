@@ -21,6 +21,16 @@
   text-wrap: balance;
 }
 
+// Section heading size, used on the <h2> in lc-section-header.
+.lc-h1 {
+  margin: 0;
+  font-size: var(--lc-fs-h1);
+  font-weight: var(--lc-fw-head);
+  line-height: var(--lc-lh-tight);
+  letter-spacing: var(--lc-tracking-tight);
+  color: var(--lc-text);
+}
+
 .lc-lead {
   margin: 0;
   font-size: var(--lc-fs-lead);

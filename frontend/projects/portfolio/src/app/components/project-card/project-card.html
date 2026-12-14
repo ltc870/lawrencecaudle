@@ -1,0 +1,53 @@
+<article class="lc-card lc-post-card lc-project-card">
+  <div class="lc-media"></div>
+  <div class="lc-post-card__body">
+    <div class="lc-project-card__head">
+      <span class="lc-status" [class]="statusClasses[project().status]">{{
+        statusLabels[project().status]
+      }}</span>
+      <span class="lc-meta">{{ project().slug }}</span>
+    </div>
+    @if (headingLevel() === 2) {
+      <h2 class="lc-post-card__title">
+        <a class="lc-post-card__link" [routerLink]="['/projects', project().slug]">{{
+          project().title
+        }}</a>
+      </h2>
+    } @else {
+      <h3 class="lc-post-card__title">
+        <a class="lc-post-card__link" [routerLink]="['/projects', project().slug]">{{
+          project().title
+        }}</a>
+      </h3>
+    }
+    <p class="lc-project-card__summary">{{ project().summary }}</p>
+    <ul class="lc-chip-row">
+      @for (techKey of project().tech; track techKey) {
+        <li class="lc-chip lc-chip--static lc-chip--sm">{{ techLabels[techKey] }}</li>
+      }
+    </ul>
+    <div class="lc-project-card__actions">
+      @if (project().demoUrl) {
+        <a
+          class="lc-btn lc-btn--secondary lc-btn--sm"
+          [href]="project().demoUrl"
+          target="_blank"
+          rel="noopener"
+          >Live demo -&gt; <span class="lc-sr-only">(opens in a new tab)</span></a
+        >
+      }
+      @if (project().sourceUrl) {
+        <a
+          class="lc-btn lc-btn--ghost lc-btn--sm"
+          [href]="project().sourceUrl"
+          target="_blank"
+          rel="noopener"
+          >Source -&gt; <span class="lc-sr-only">(opens in a new tab)</span></a
+        >
+      }
+      @if (!project().demoUrl && !project().sourceUrl) {
+        <span class="lc-meta">No public links. Details inside -&gt;</span>
+      }
+    </div>
+  </div>
+</article>

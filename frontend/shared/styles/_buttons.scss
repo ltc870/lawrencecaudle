@@ -1,5 +1,7 @@
 // lc-ui buttons, on <a> or <button>. Only the variants a built section uses.
 
+@use 'breakpoints';
+
 .lc-btn {
   display: inline-flex;
   align-items: center;
@@ -50,6 +52,18 @@
 .lc-btn--ghost:hover {
   background: rgba(255, 255, 255, 0.05);
   color: var(--lc-text);
+}
+
+// Small size. Stays 44px tall on touch-sized screens; 38px above 768px.
+.lc-btn--sm {
+  min-height: 44px;
+  padding: 0 13px;
+  border-radius: 10px;
+  font-size: 13.5px;
+
+  @include breakpoints.above(768px) {
+    min-height: 38px;
+  }
 }
 
 // Outline is left out of the transition so the focus ring appears at once.
