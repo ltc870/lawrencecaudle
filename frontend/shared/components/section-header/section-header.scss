@@ -1,0 +1,27 @@
+:host {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 2rem;
+}
+
+.lc-sec-head__text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lc-sec-head__lead {
+  max-width: 60ch;
+}
+
+// Mono action link on the right; 44px tall so it meets the touch-target minimum.
+.lc-sec-head__action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 500 14px/1 var(--lc-font-code);
+  white-space: nowrap;
+}

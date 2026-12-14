@@ -1,0 +1,23 @@
+<div class="lc-sec-head__text">
+  <p class="lc-label">// {{ label() }}</p>
+  <h2 [id]="headingId()" class="lc-h1">{{ heading() }}</h2>
+  @if (lead()) {
+    <p class="lc-lead lc-sec-head__lead">{{ lead() }}</p>
+  }
+</div>
+@if (action(); as link) {
+  @switch (link.kind) {
+    @case ('route') {
+      <a class="lc-link lc-sec-head__action" [routerLink]="link.path">{{ link.label }}</a>
+    }
+    @case ('file') {
+      <a class="lc-link lc-sec-head__action" [href]="link.path">{{ link.label }}</a>
+    }
+    @case ('external') {
+      <a class="lc-link lc-sec-head__action" [href]="link.url" target="_blank" rel="noopener"
+        >{{ link.label }}
+        <span class="lc-sr-only"> (external site, opens in a new tab)</span>
+      </a>
+    }
+  }
+}

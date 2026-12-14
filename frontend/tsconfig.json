@@ -37,6 +37,9 @@
       "path": "./projects/blog/tsconfig.spec.json"
     },
     {
+      "path": "./shared/tsconfig.lib.json"
+    },
+    {
       "path": "./shared/tsconfig.spec.json"
     }
   ]

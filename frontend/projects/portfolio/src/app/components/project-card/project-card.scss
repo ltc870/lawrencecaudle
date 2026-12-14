@@ -1,0 +1,77 @@
+@use '../../../../../../shared/styles/breakpoints';
+
+:host {
+  display: grid;
+}
+
+// Placeholder pattern while a project has no hero image (R35).
+// Three versions, chosen by the card's position in the grid.
+.lc-media {
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid var(--lc-border);
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 32px),
+    radial-gradient(60% 90% at 82% 12%, rgba(242, 183, 5, 0.2), transparent 70%),
+    radial-gradient(55% 70% at 8% 100%, rgba(255, 159, 28, 0.12), transparent 70%), #141416;
+}
+
+:host(:nth-child(3n + 2)) .lc-media {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 24px),
+    radial-gradient(70% 80% at 20% 20%, rgba(255, 159, 28, 0.16), transparent 70%),
+    radial-gradient(50% 60% at 100% 100%, rgba(242, 183, 5, 0.1), transparent 70%), #151517;
+}
+
+:host(:nth-child(3n + 3)) .lc-media {
+  background:
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 18px),
+    radial-gradient(60% 70% at 50% 0%, rgba(242, 183, 5, 0.16), transparent 70%), #131315;
+}
+
+.lc-post-card__body {
+  gap: 16px;
+}
+
+.lc-project-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.lc-project-card__summary {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--lc-text-body);
+}
+
+.lc-chip-row {
+  gap: 6px;
+}
+
+// Pinned to the bottom of the card. Above the stretched title link, so the buttons get their own clicks.
+.lc-project-card__actions {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--lc-border);
+}
+
+// Same height as a small button (44px here, 38px above 768px), so the dividers line up across a row.
+// Not in the canvas, which used 12px at every width.
+.lc-project-card__actions .lc-meta {
+  padding-block: 12px;
+
+  @include breakpoints.above(768px) {
+    padding-block: 9px;
+  }
+}
