@@ -1,0 +1,16 @@
+@if (steps.length >= 1) {
+  <section class="lc-section" aria-labelledby="journey-title">
+    <div class="lc-container">
+      <lc-section-header
+        label="journey"
+        heading="From agriculture to software engineering"
+        headingId="journey-title"
+        lead="Each stop taught me something I still use when I build. The blog covers what I'm learning now."
+        [action]="moreAboutMeAction"
+      />
+      <div class="lc-card lc-journey__card">
+        <lc-journey-timeline [steps]="steps" />
+      </div>
+    </div>
+  </section>
+}
