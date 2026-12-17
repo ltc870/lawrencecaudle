@@ -1,0 +1,20 @@
+<ol class="lc-timeline">
+  @for (step of steps(); track step.title; let index = $index) {
+    <li
+      class="lc-step"
+      [class]="stateClasses[step.state]"
+      [attr.aria-current]="step.state === 'now' ? 'step' : null"
+    >
+      <span class="lc-step__dot" aria-hidden="true">{{ stepNumber(index) }}</span>
+      <div class="lc-step__text">
+        @if (headingLevel() === 2) {
+          <h2 class="lc-step__title">{{ step.title }}</h2>
+        } @else {
+          <h3 class="lc-step__title">{{ step.title }}</h3>
+        }
+        <p class="lc-meta lc-step__when">{{ step.when }}</p>
+        <p class="lc-step__summary">{{ step.summary }}</p>
+      </div>
+    </li>
+  }
+</ol>

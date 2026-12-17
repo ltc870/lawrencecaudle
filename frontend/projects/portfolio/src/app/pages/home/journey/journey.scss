@@ -1,0 +1,17 @@
+@use '../../../../../../../shared/styles/breakpoints';
+
+:host {
+  display: block;
+}
+
+// 2rem top and bottom; the sides follow --lc-card-pad (1.5rem at 640px and below, 2rem above).
+.lc-journey__card {
+  padding: 2rem var(--lc-card-pad);
+}
+
+@include breakpoints.above(900px) {
+  // The canvas padding, once the steps sit in one row.
+  .lc-journey__card {
+    padding: 2.5rem 2rem;
+  }
+}

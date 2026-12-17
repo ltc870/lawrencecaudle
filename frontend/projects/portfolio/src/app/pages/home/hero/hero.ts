@@ -12,6 +12,7 @@ import { nowItems, nowUpdated } from '../../../models/now-items';
 export class Hero {
   protected readonly nowItems = nowItems;
   protected readonly nowUpdated = nowUpdated;
+
   protected readonly stateLabels: Record<NowState, string> = {
     now: 'Now',
     ongoing: 'Ongoing',
@@ -19,6 +20,6 @@ export class Hero {
   };
 
   protected rowNumber(index: number): string {
-    return `${(index + 1).toString().padStart(2, '0')}`;
+    return (index + 1).toString().padStart(2, '0');
   }
 }
