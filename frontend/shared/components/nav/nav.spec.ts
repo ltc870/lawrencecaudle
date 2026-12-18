@@ -44,6 +44,13 @@ describe('Nav', () => {
     return match;
   }
 
+  function spokenWords(text: string): string[] {
+    return text
+      .toLowerCase()
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((word) => word.length > 0);
+  }
+
   it('renders one link per entry, in order', () => {
     const links = Array.from(element.querySelectorAll<HTMLAnchorElement>('.lc-navlink'));
     const labels = links.map((link) => link.textContent?.replace(/\s+/g, ' ').trim());
@@ -90,5 +97,14 @@ describe('Nav', () => {
     expect(document.activeElement).toBe(mainElement);
 
     mainElement.remove();
+  });
+
+  it("includes the wordmark's visible text in its accessible name", () => {
+    const wordmarkLink = element.querySelector<HTMLAnchorElement>('.lc-wordmark');
+    const visibleWords = spokenWords(wordmarkLink?.textContent ?? '');
+    const nameWords = spokenWords(wordmarkLink?.getAttribute('aria-label') ?? '');
+
+    expect(visibleWords).toEqual(['lc', 'lawrence', 'caudle']);
+    expect(nameWords.slice(0, visibleWords.length)).toEqual(visibleWords);
   });
 });
