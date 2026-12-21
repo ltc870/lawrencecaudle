@@ -1,0 +1,101 @@
+@use '../../../../../../../shared/styles/breakpoints';
+
+:host {
+  display: block;
+}
+
+// The bar and group lines run edge to edge; overflow keeps them inside the card's corners.
+.lc-stackpanel {
+  padding: 0;
+  overflow: hidden;
+}
+
+.lc-stack-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  color: var(--lc-text-muted);
+  font: 400 12.5px/1.4 var(--lc-font-code);
+}
+
+.lc-stack-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lc-stack-legend__swatch {
+  width: 18px;
+  aspect-ratio: 3 / 2;
+  border: 1px solid var(--lc-border-strong);
+  border-radius: var(--lc-radius-pill);
+}
+
+// Same dashes as .lc-chip--studying.
+.lc-stack-legend__swatch--studying {
+  border-style: dashed;
+  border-color: var(--lc-text-muted);
+}
+
+.lc-stackpanel__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.lc-stack-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+}
+
+// Lines only between neighbours, so any number of groups lays out cleanly (R50).
+.lc-stack-group + .lc-stack-group {
+  border-top: 1px solid var(--lc-border);
+}
+
+.lc-stack-group__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+// An <h3> styled as a label: drops the heading's bold.
+.lc-stack-group__label {
+  font-weight: 400;
+}
+
+.lc-stack-group__address {
+  color: var(--lc-text-muted);
+  font: 400 12px/1 var(--lc-font-code);
+}
+
+@include breakpoints.above(720px) {
+  .lc-stackpanel__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lc-stack-group {
+    padding: 24px 24px 26px;
+  }
+
+  // Two columns: a top line from the second row on, and a left line on the right column.
+  .lc-stack-group + .lc-stack-group {
+    border-top: 0;
+  }
+
+  .lc-stack-group:nth-child(n + 3) {
+    border-top: 1px solid var(--lc-border);
+  }
+
+  .lc-stack-group:nth-child(even) {
+    border-left: 1px solid var(--lc-border);
+  }
+
+  // With an odd count, the last group spans both columns, so no cell is left empty.
+  .lc-stack-group:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
