@@ -1,0 +1,54 @@
+@if (groups.length >= 1) {
+  <section class="lc-section" aria-labelledby="stack-title">
+    <div class="lc-container">
+      <lc-section-header
+        label="stack"
+        heading="What I work with"
+        headingId="stack-title"
+        lead="Grouped by what each tool is for. There are no ratings here; the projects show the depth."
+      />
+      <div class="lc-card lc-stackpanel">
+        <div class="lc-panel-bar">
+          <div aria-hidden="true">
+            <span class="lc-code__lang">sys</span>
+            <span class="lc-panel-bar__file">STACK.SYS</span>
+          </div>
+          <p class="lc-stack-legend" aria-hidden="true">
+            <span class="lc-stack-legend__item">
+              <span class="lc-stack-legend__swatch"></span>
+              in regular use
+            </span>
+            <span class="lc-stack-legend__item">
+              <span class="lc-stack-legend__swatch lc-stack-legend__swatch--studying"></span>
+              studying now
+            </span>
+          </p>
+        </div>
+        <div class="lc-stackpanel__grid">
+          @for (group of groups; track group.label; let index = $index) {
+            <div class="lc-stack-group">
+              <div class="lc-stack-group__head">
+                <h3 class="lc-label lc-stack-group__label">
+                  <span aria-hidden="true">// </span>{{ group.label }}
+                </h3>
+                <span class="lc-stack-group__address" aria-hidden="true">{{
+                  groupAddress(index)
+                }}</span>
+              </div>
+              <ul class="lc-chip-row">
+                @for (groupItem of group.items; track groupItem.name) {
+                  <li class="lc-chip lc-chip--static" [class]="chipStateClasses[groupItem.state]">
+                    {{ groupItem.name }}
+                    @if (groupItem.state === 'studying') {
+                      <span class="lc-sr-only"> (studying now)</span>
+                    }
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+}

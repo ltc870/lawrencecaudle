@@ -32,3 +32,10 @@
   padding: 0 10px;
   font-size: 12px;
 }
+
+// "Studying now": the dashes are the only visual cue, so they use the muted
+// text color (5.2:1 on surface 1) instead of the canvas's 24% white (2.2:1).
+.lc-chip--studying {
+  border-style: dashed;
+  border-color: var(--lc-text-muted);
+}
