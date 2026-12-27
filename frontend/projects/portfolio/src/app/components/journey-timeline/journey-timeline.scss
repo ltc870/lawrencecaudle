@@ -8,7 +8,7 @@
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 22px;
+  gap: 1.375rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -18,9 +18,9 @@
 .lc-timeline::before {
   content: '';
   position: absolute;
-  top: 22px;
-  bottom: 22px;
-  left: 21px;
+  top: 1.375rem;
+  bottom: 1.375rem;
+  left: calc(1.375rem - 1px); // half the 2px line, so it stays centered on the dots
   width: 2px;
   background: linear-gradient(
     180deg,
@@ -34,14 +34,14 @@
   position: relative;
   display: flex;
   align-items: flex-start;
-  gap: 18px;
+  gap: 1.125rem;
 }
 
 .lc-step__dot {
   flex: none;
   display: grid;
   place-items: center;
-  width: 44px;
+  width: 2.75rem;
   aspect-ratio: 1;
   border: 1px solid var(--lc-border-strong);
   border-radius: 50%;
@@ -49,7 +49,7 @@
   // A ring of the page color, so the line stops at the dot instead of running through it.
   box-shadow: 0 0 0 6px var(--lc-bg);
   color: var(--lc-text-muted);
-  font: 400 13px/1 var(--lc-font-label);
+  font: 400 0.8125rem/1 var(--lc-font-label);
 }
 
 .lc-step--now .lc-step__dot {
@@ -64,26 +64,26 @@
   color: var(--lc-primary);
 }
 
-// The 10px puts the title level with the middle of the dot while the steps are stacked.
+// The top padding puts the title level with the middle of the dot while the steps are stacked.
 .lc-step__text {
   min-width: 0;
-  padding-top: 10px;
+  padding-top: 0.625rem;
 }
 
 .lc-step__title {
   margin: 0;
   color: var(--lc-text);
-  font: 700 17px/1.3 var(--lc-font-sans);
+  font: 700 1.0625rem/1.3 var(--lc-font-sans);
 }
 
 .lc-step__when {
-  margin: 6px 0 0;
+  margin: 0.375rem 0 0;
 }
 
 .lc-step__summary {
-  margin: 8px 0 0;
+  margin: 0.5rem 0 0;
   color: var(--lc-text-body);
-  font-size: 15px;
+  font-size: 0.9375rem;
   line-height: 1.6;
 }
 
@@ -93,14 +93,14 @@
     grid-template-columns: none;
     grid-auto-flow: column;
     grid-auto-columns: minmax(0, 1fr);
-    gap: 16px;
+    gap: 1rem;
   }
 
-  // The line turns horizontal: through the dots' centers, from the first dot to 22px short of the right edge.
+  // The line turns horizontal: through the dots' centers, from the first dot to half a dot short of the right edge.
   .lc-timeline::before {
     bottom: auto;
-    left: 22px;
-    right: 22px;
+    left: 1.375rem;
+    right: 1.375rem;
     width: auto;
     height: 2px;
     background: linear-gradient(
@@ -113,7 +113,7 @@
 
   .lc-step {
     flex-direction: column;
-    gap: 14px;
+    gap: 0.875rem;
   }
 
   .lc-step__text {

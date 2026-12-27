@@ -6,8 +6,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 12px 14px 12px 20px;
+  gap: 0.75rem;
+  padding: 0.75rem 0.875rem 0.75rem 1.25rem;
   border-bottom: 1px solid var(--lc-border);
   background: rgba(255, 255, 255, 0.02);
 }
@@ -16,12 +16,12 @@
 .lc-panel-bar > div {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 0.75rem;
   min-width: 0;
 }
 
 .lc-panel-bar__file {
-  font: 400 12.5px / 1 var(--lc-font-code);
+  font: 400 0.78125rem / 1 var(--lc-font-code); // 12.5px
   color: var(--lc-text-muted);
   white-space: nowrap;
 }
@@ -31,17 +31,17 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px 16px;
-  padding: 10px 20px;
+  gap: 0.5rem 1rem;
+  padding: 0.625rem 1.25rem;
   border-top: 1px solid var(--lc-border);
   background: rgba(255, 255, 255, 0.015);
 }
 
-// The footer's link: mono, with a 44px touch target.
+// The footer's link: mono, with a 2.75rem (44px) touch target.
 .lc-panel-foot__action {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  font: 500 14px / 1 var(--lc-font-code);
+  min-height: 2.75rem;
+  font: 500 0.875rem / 1 var(--lc-font-code);
   white-space: nowrap;
 }
