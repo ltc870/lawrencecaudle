@@ -5,7 +5,7 @@
 }
 
 .lc-post-card__body {
-  gap: 16px;
+  gap: 1rem;
 }
 
 .lc-project-card__head {
@@ -13,18 +13,18 @@
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 8px 12px;
+  gap: 0.5rem 0.75rem;
 }
 
 .lc-project-card__summary {
   margin: 0;
-  font-size: 15.5px;
+  font-size: 0.96875rem; // 15.5px
   line-height: 1.6;
   color: var(--lc-text-body);
 }
 
 .lc-chip-row {
-  gap: 6px;
+  gap: 0.375rem;
 }
 
 // Pinned to the bottom of the card. Above the stretched title link, so the buttons get their own clicks.
@@ -34,18 +34,18 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   margin-top: auto;
-  padding-top: 16px;
+  padding-top: 1rem;
   border-top: 1px solid var(--lc-border);
 }
 
-// Same height as a small button (44px here, 38px above 768px), so the dividers line up across a row.
-// Not in the canvas, which used 12px at every width.
+// Same height as a small button (2.75rem here, 2.375rem above 768px), so the dividers line up across a row.
+// Not in the canvas, which used the larger padding at every width.
 .lc-project-card__actions .lc-meta {
-  padding-block: 12px;
+  padding-block: 0.75rem;
 
   @include breakpoints.above(768px) {
-    padding-block: 9px;
+    padding-block: 0.5625rem;
   }
 }

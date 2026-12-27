@@ -41,18 +41,18 @@
 .lc-meta {
   margin: 0;
   font-family: var(--lc-font-code);
-  font-size: 12.5px;
+  font-size: 0.78125rem; // 12.5px
   letter-spacing: 0.01em;
   color: var(--lc-text-muted);
 }
 
 .lc-link {
-  border-radius: 4px;
+  border-radius: 0.25rem;
   color: var(--lc-text);
   text-decoration: underline;
   text-decoration-color: var(--lc-accent);
   text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
+  text-underline-offset: 0.25rem;
 }
 
 .lc-link:hover {

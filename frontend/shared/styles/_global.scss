@@ -8,7 +8,7 @@
 
 // -- Base -------------------------------------------------------------------
 
-// Width and height include padding and border, so 44px tall means 44px tall.
+// Width and height include padding and border, so 2.75rem tall means 2.75rem tall.
 *,
 *::before,
 *::after {
@@ -29,10 +29,12 @@ body {
   background-attachment: fixed;
   color: var(--lc-text-body);
   font-family: var(--lc-font-sans);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.6;
   font-feature-settings: var(--lc-font-features);
   font-variant-ligatures: none;
+  // A word too long for its line (a web address in a card title) breaks instead of being cut off.
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -53,7 +55,7 @@ body {
 
 // -- Layout -----------------------------------------------------------------
 
-// Centers content at 1200px max, with the fluid side gutter.
+// Centers content at --lc-container max, with the fluid side gutter.
 .lc-container {
   width: 100%;
   max-width: var(--lc-container);

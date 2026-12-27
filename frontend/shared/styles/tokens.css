@@ -59,9 +59,9 @@
   --lc-glow: 0 10px 28px -10px rgba(255, 159, 28, 0.55);
 
   /* -- Radius ------------------------------------------------------------- */
-  --lc-radius-control: 12px; /* inputs, buttons */
-  --lc-radius-inner: 14px; /* code blocks, media inside cards */
-  --lc-radius-card: 20px; /* cards, modals */
+  --lc-radius-control: 0.75rem; /* inputs, buttons */
+  --lc-radius-inner: 0.875rem; /* code blocks, media inside cards */
+  --lc-radius-card: 1.25rem; /* cards, modals */
   --lc-radius-pill: 9999px; /* chips */
 
   /* -- Spacing ------------------------------------------------------------ */
@@ -79,7 +79,7 @@
   --lc-gap-lg: 2rem;
   --lc-card-pad: 1.5rem; /* 2rem above 640px (end of file) */
   --lc-gutter-x: clamp(1rem, 4vw, 2.5rem);
-  --lc-container: 1200px;
+  --lc-container: 75rem;
   --lc-reading: 68ch;
 
   /* -- Type --------------------------------------------------------------- */
@@ -89,15 +89,15 @@
   /* Ligatures and contextual alternates off: "->" and "=>" stay literal. */
   --lc-font-features: 'liga' 0, 'calt' 0, 'dlig' 0;
 
-  --lc-fs-display: clamp(40px, 5.2vw, 64px);
-  --lc-fs-h1: clamp(30px, 3.6vw, 40px);
-  --lc-fs-h2: clamp(24px, 2.6vw, 28px);
-  --lc-fs-h3: 20px;
-  --lc-fs-lead: clamp(17px, 1.6vw, 20px);
-  --lc-fs-body: 17px; /* 18px above 640px (end of file) */
-  --lc-fs-ui: 15px;
-  --lc-fs-label: 13px;
-  --lc-fs-code: 14px;
+  --lc-fs-display: clamp(2.5rem, 5.2vw, 4rem);
+  --lc-fs-h1: clamp(1.875rem, 3.6vw, 2.5rem);
+  --lc-fs-h2: clamp(1.5rem, 2.6vw, 1.75rem);
+  --lc-fs-h3: 1.25rem;
+  --lc-fs-lead: clamp(1.0625rem, 1.6vw, 1.25rem);
+  --lc-fs-body: 1.0625rem; /* 1.125rem above 640px (end of file) */
+  --lc-fs-ui: 0.9375rem;
+  --lc-fs-label: 0.8125rem;
+  --lc-fs-code: 0.875rem;
   --lc-fw-head: 800;
   --lc-fw-body: 400;
   --lc-lh-tight: 1.1;
@@ -123,11 +123,11 @@
 }
 
 /* Wider than 640px: roomier cards and a larger post body. Plain CSS cannot
-   use the above() mixin, so the range syntax is written out here: 640px must
-   stay in the $widths list in _breakpoints.scss. */
-@media (width > 640px) {
+   use the above() mixin, so the range syntax and the rem value (640 / 16) are
+   written out here: 640px must stay in the $widths list in _breakpoints.scss. */
+@media (width > 40rem) {
   :root {
     --lc-card-pad: 2rem;
-    --lc-fs-body: 18px;
+    --lc-fs-body: 1.125rem;
   }
 }

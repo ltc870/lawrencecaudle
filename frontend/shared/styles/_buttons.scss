@@ -6,9 +6,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 0 18px;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
   border: 1px solid transparent;
   border-radius: var(--lc-radius-control);
   font: 600 var(--lc-fs-ui) / 1 var(--lc-font-sans);
@@ -54,15 +54,15 @@
   color: var(--lc-text);
 }
 
-// Small size. Stays 44px tall on touch-sized screens; 38px above 768px.
+// Small size. Stays 2.75rem (44px) tall on touch-sized screens; 2.375rem (38px) above 768px.
 .lc-btn--sm {
-  min-height: 44px;
-  padding: 0 13px;
-  border-radius: 10px;
-  font-size: 13.5px;
+  min-height: 2.75rem;
+  padding: 0 0.8125rem;
+  border-radius: 0.625rem;
+  font-size: 0.84375rem; // 13.5px
 
   @include breakpoints.above(768px) {
-    min-height: 38px;
+    min-height: 2.375rem;
   }
 }
 

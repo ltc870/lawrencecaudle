@@ -43,9 +43,9 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px 24px;
-  min-height: 72px;
-  padding-block: 10px;
+  gap: 0.5rem 1.5rem;
+  min-height: 4.5rem;
+  padding-block: 0.625rem;
 }
 
 // -- Skip link (R20) ----------------------------------------------------------
@@ -54,17 +54,17 @@
 
 .lc-skip-link {
   position: absolute;
-  // Phone: the two-row bar puts the wordmark at the top padding (10px), so
-  // the pill sits there too. Wider screens center it in the 72px bar
+  // Phone: the two-row bar puts the wordmark at the top padding, so
+  // the pill sits there too. Wider screens center it in the one-row bar
   // (the "Wider than 720px" block).
-  top: 10px;
+  top: 0.625rem;
   // Same spot as the wordmark: the container's side gutter.
   left: var(--lc-gutter-x);
   z-index: 1;
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 0 18px;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
   border-radius: var(--lc-radius-control);
   background: var(--lc-primary);
   color: var(--lc-on-primary);
@@ -92,12 +92,12 @@
 .lc-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  min-height: 44px;
+  gap: 0.625rem;
+  min-height: 2.75rem;
   // The focus ring follows this radius.
-  border-radius: 8px;
+  border-radius: 0.5rem;
   color: var(--lc-text);
-  font: 400 15px / 1 var(--lc-font-label);
+  font: 400 0.9375rem / 1 var(--lc-font-label);
   letter-spacing: 0.1em;
   text-decoration: none;
 }
@@ -106,12 +106,12 @@
 .lc-wordmark__mark {
   display: grid;
   place-items: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 7px;
+  width: 1.625rem;
+  height: 1.625rem;
+  border-radius: 0.4375rem;
   background: var(--lc-primary);
   color: var(--lc-on-primary);
-  font: 400 12px / 1 var(--lc-font-label);
+  font: 400 0.75rem / 1 var(--lc-font-label);
   letter-spacing: 0;
 }
 
@@ -126,18 +126,18 @@
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 2px;
+  gap: 0.125rem;
   // One row that scrolls sideways when the links are wider than the screen.
   overflow-x: auto;
-  // The 6px padding gives focus rings room inside the scrolling box (which
+  // The padding gives focus rings room inside the scrolling box (which
   // clips anything outside it); the negative margin cancels the padding,
-  // and the extra 8px on each side lines the link text up with the
+  // and the extra 0.5rem on each side lines the link text up with the
   // wordmark (frame 11).
-  padding: 6px;
-  margin: -6px -14px;
-  // A full row of its own, plus the 14px pulled out on each side (a set
+  padding: 0.375rem;
+  margin: -0.375rem -0.875rem;
+  // A full row of its own, plus the 0.875rem pulled out on each side (a set
   // width does not grow with negative margins, so it is added here).
-  width: calc(100% + 28px);
+  width: calc(100% + 1.75rem);
   // No visible scrollbar; touch, trackpad and Shift+wheel still scroll.
   scrollbar-width: none;
 
@@ -153,14 +153,14 @@
   // strip scrolls instead. On wider screens nothing needs to shrink anyway.
   flex: none;
   // Space between the RSS icon and its label.
-  gap: 6px;
-  // 44px touch target.
-  min-height: 44px;
-  // Phone padding and size; wider screens use 0 12px and 15px.
-  padding: 0 10px;
-  border-radius: 10px;
+  gap: 0.375rem;
+  // 2.75rem (44px) touch target.
+  min-height: 2.75rem;
+  // Phone padding and size; wider screens use 0 0.75rem and --lc-fs-ui.
+  padding: 0 0.625rem;
+  border-radius: 0.625rem;
   color: var(--lc-text-body);
-  font: 500 14.5px / 1 var(--lc-font-sans);
+  font: 500 0.90625rem / 1 var(--lc-font-sans); // 14.5px
   text-decoration: none;
   // A label never breaks over two lines ("lawrencecaudle.com ->").
   white-space: nowrap;
@@ -177,7 +177,7 @@
   &[aria-current='page'] {
     color: var(--lc-text);
     box-shadow: inset 0 -2px 0 var(--lc-primary);
-    border-radius: 10px 10px 2px 2px;
+    border-radius: 0.625rem 0.625rem 2px 2px;
   }
 }
 
@@ -197,10 +197,10 @@
 // -- Wider than 720px: one row, links on the right ------------------------------
 
 @include breakpoints.above(720px) {
-  // One row: the wordmark is centered in the 72px bar ((72 - 44) / 2 = 14px),
+  // One row: the wordmark is centered in the bar ((4.5rem - 2.75rem) / 2 = 0.875rem),
   // so the pill is too.
   .lc-skip-link {
-    top: 14px;
+    top: 0.875rem;
   }
 
   // Back to a plain wrapping row: no scrolling, and no padding, negative
@@ -214,7 +214,7 @@
   }
 
   .lc-navlink {
-    padding: 0 12px;
+    padding: 0 0.75rem;
     font-size: var(--lc-fs-ui);
   }
 }
@@ -223,9 +223,9 @@
 // Mono and muted, so they read as "leaving". Hover uses the .lc-navlink rule.
 // Below the wider-screen block on purpose: this rule and the .lc-navlink
 // font-size in that block have the same specificity, so the one written
-// later wins, and 13px holds at every width.
+// later wins, and 0.8125rem holds at every width.
 .lc-navlink--out {
   color: var(--lc-text-muted);
   font-family: var(--lc-font-code);
-  font-size: 13px;
+  font-size: 0.8125rem;
 }

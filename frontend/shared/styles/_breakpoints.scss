@@ -10,6 +10,7 @@
 // ==========================================================================
 
 @use 'sass:list';
+@use 'sass:math';
 
 // Smallest first. lc-ui is mobile-first (R24): a component's base styles are
 // the phone layout, and each above() block adds what changes on wider screens.
@@ -19,7 +20,10 @@
 $widths: 520px, 640px, 720px, 768px, 860px, 900px, 1080px, 1180px;
 
 // Applies the rules inside it on screens wider than $width.
-// Range syntax (width > 720px) starts exactly where "720px and narrower" ends,
+// The width is written in px and comes out in rem (720px -> 45rem), so a larger
+// browser font size switches to the roomier layout later (R64). A media query's
+// rem always follows the browser's setting, never a font-size set on the page.
+// Range syntax (width > 45rem) starts exactly where "720px and narrower" ends,
 // so every width keeps the meaning it has in the design system's table.
 // Only the widths above are allowed, so a one-off value stops the build
 // instead of quietly becoming a ninth breakpoint.
@@ -28,7 +32,7 @@ $widths: 520px, 640px, 720px, 768px, 860px, 900px, 1080px, 1180px;
     @error 'Unknown breakpoint #{$width}. Use one of: #{$widths}.';
   }
 
-  @media (width > $width) {
+  @media (width > #{math.div($width, 16px) * 1rem}) {
     @content;
   }
 }
