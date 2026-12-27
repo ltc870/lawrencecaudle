@@ -1,0 +1,4 @@
+// Fills its grid cell, so the cards in a row share one height.
+:host {
+  display: grid;
+}

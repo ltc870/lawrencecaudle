@@ -1,0 +1,34 @@
+<article class="lc-card lc-post-card">
+  <div class="lc-media"></div>
+  <div class="lc-post-card__body">
+    <p class="lc-meta">
+      <time [attr.datetime]="post().publishedOn">{{
+        post().publishedOn | date: 'mediumDate'
+      }}</time>
+      <span aria-hidden="true"> &middot;</span>
+      {{ post().readingMinutes }} min read
+    </p>
+    @if (headingLevel() === 2) {
+      <h2 class="lc-post-card__title">
+        <a class="lc-post-card__link" [href]="postUrl()" target="_blank" rel="noopener">
+          {{ post().title }}<span class="lc-sr-only"> (opens the blog in a new tab)</span>
+        </a>
+      </h2>
+    } @else {
+      <h3 class="lc-post-card__title">
+        <a class="lc-post-card__link" [href]="postUrl()" target="_blank" rel="noopener">
+          {{ post().title }}<span class="lc-sr-only"> (opens the blog in a new tab)</span>
+        </a>
+      </h3>
+    }
+    <p class="lc-post-card__excerpt">{{ post().excerpt }}</p>
+    <div class="lc-post-card__foot">
+      @if (firstTag(); as tag) {
+        <span class="lc-chip lc-chip--static lc-chip--sm"
+          ><span class="lc-sr-only">Tag: </span>{{ tag }}</span
+        >
+      }
+      <span class="lc-post-card__more" aria-hidden="true">Read -&gt;</span>
+    </div>
+  </div>
+</article>
