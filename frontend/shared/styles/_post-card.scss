@@ -9,6 +9,36 @@
   overflow: hidden;
 }
 
+// Placeholder pattern while a card has no hero image (R35).
+// Three versions, chosen by the position of the card's host element in its grid,
+// so the <article class="lc-post-card"> must be that element's direct child.
+.lc-media {
+  aspect-ratio: 16 / 9;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 32px),
+    radial-gradient(60% 90% at 82% 12%, rgba(242, 183, 5, 0.2), transparent 70%),
+    radial-gradient(55% 70% at 8% 100%, rgba(255, 159, 28, 0.12), transparent 70%), #141416;
+}
+
+:nth-child(3n + 2) > .lc-post-card > .lc-media {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 24px),
+    radial-gradient(70% 80% at 20% 20%, rgba(255, 159, 28, 0.16), transparent 70%),
+    radial-gradient(50% 60% at 100% 100%, rgba(242, 183, 5, 0.1), transparent 70%), #151517;
+}
+
+:nth-child(3n + 3) > .lc-post-card > .lc-media {
+  background:
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 18px),
+    radial-gradient(60% 70% at 50% 0%, rgba(242, 183, 5, 0.16), transparent 70%), #131315;
+}
+
+.lc-post-card > .lc-media {
+  border-bottom: 1px solid var(--lc-border);
+}
+
 .lc-post-card__body {
   display: flex;
   flex: 1;
@@ -31,7 +61,7 @@
 
 // Stretches the link over the whole card, so a click anywhere opens it.
 .lc-post-card__link::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   z-index: 1;
@@ -48,6 +78,34 @@
   outline-offset: 3px;
 }
 
+// At most three lines, so the cards in a row stay even.
+.lc-post-card__excerpt {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--lc-text-body);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+// Pinned to the bottom of the card, so the "Read ->" rows line up across a row.
+.lc-post-card__foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+// Stays on the right when the post has no tag.
+.lc-post-card__more {
+  margin-left: auto;
+  font: 500 13px/1 var(--lc-font-code);
+  color: var(--lc-text-muted);
+}
+
 .lc-post-card:hover {
   border-color: var(--lc-border-hot);
   background:
@@ -56,9 +114,19 @@
   box-shadow: var(--lc-shadow-2);
 }
 
+.lc-post-card:hover .lc-post-card__more {
+  color: var(--lc-accent);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .lc-post-card {
     transition-property: border-color, box-shadow, transform;
+    transition-duration: var(--lc-duration);
+    transition-timing-function: var(--lc-ease);
+  }
+
+  .lc-post-card__more {
+    transition-property: color;
     transition-duration: var(--lc-duration);
     transition-timing-function: var(--lc-ease);
   }

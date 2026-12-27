@@ -1,0 +1,17 @@
+@if (posts.length >= 1) {
+  <section class="lc-section" aria-labelledby="blog-title">
+    <div class="lc-container">
+      <lc-section-header
+        label="latest from the blog"
+        heading="Still learning, in public"
+        headingId="blog-title"
+        [action]="readTheBlogAction"
+      />
+      <div class="lc-grid-3">
+        @for (post of posts; track post.slug) {
+          <lc-post-card [post]="post" />
+        }
+      </div>
+    </div>
+  </section>
+}

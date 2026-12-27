@@ -51,7 +51,7 @@
 }
 
 // Lines only between neighbours, so any number of groups lays out cleanly (R50).
-.lc-stack-group + .lc-stack-group {
+.lc-stack-group:not(:first-child) {
   border-top: 1px solid var(--lc-border);
 }
 
@@ -82,12 +82,9 @@
   }
 
   // Two columns: a top line from the second row on, and a left line on the right column.
-  .lc-stack-group + .lc-stack-group {
+  // Same weight as the rule above once Angular adds its attribute, so this later one wins.
+  .lc-stack-group:nth-child(2) {
     border-top: 0;
-  }
-
-  .lc-stack-group:nth-child(n + 3) {
-    border-top: 1px solid var(--lc-border);
   }
 
   .lc-stack-group:nth-child(even) {
